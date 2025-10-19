@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - HTML Practice Hub</title>
+    <meta name="description" content="Interactive HTML quiz with 40 random questions per level">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">HTML Practice Hub</h1>
+            <div class="nav-actions">
+                <button class="btn-secondary" onclick="confirmExit()">← Exit Quiz</button>
+                <span id="timer" class="timer">--:--</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <div class="level-info">
+                    <h2 id="levelTitle">Loading...</h2>
+                    <span id="levelDescription" class="level-description"></span>
+                </div>
+                
+                <div class="quiz-progress">
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progressFill" class="progress-fill"></div>
+                        </div>
+                        <span id="questionCount" class="question-count">Question 0 of 40</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="questionContainer" class="question-container">
+                <div class="question-header">
+                    <span id="questionTopic" class="question-topic"></span>
+                    <span id="questionNumber" class="question-number">#1</span>
+                </div>
+                
+                <h3 id="questionText" class="question-text">Loading question...</h3>
+                
+                <div id="optionsContainer" class="options-container">
+                    <!-- Options will be dynamically generated -->
+                </div>
+
+                <div class="question-actions">
+                    <button id="previousBtn" class="btn-secondary" onclick="previousQuestion()" disabled>
+                        ← Previous
+                    </button>
+                    
+                    <div class="question-nav">
+                        <button class="btn-outline" onclick="markForReview()">
+                            <span id="reviewText">Mark for Review</span>
+                        </button>
+                    </div>
+                    
+                    <button id="nextBtn" class="btn-primary" onclick="nextQuestion()" disabled>
+                        Next →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Question Navigator -->
+            <div class="question-navigator">
+                <h4>Question Navigator</h4>
+                <div id="questionNav" class="nav-grid">
+                    <!-- Navigation buttons will be generated -->
+                </div>
+                <div class="nav-legend">
+                    <div class="legend-item">
+                        <span class="nav-btn answered"></span>
+                        <span>Answered</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="nav-btn review"></span>
+                        <span>Review</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="nav-btn current"></span>
+                        <span>Current</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Controls -->
+            <div class="quiz-footer">
+                <div class="quiz-stats">
+                    <div class="stat">
+                        <span id="answeredCount">0</span>
+                        <label>Answered</label>
+                    </div>
+                    <div class="stat">
+                        <span id="reviewCount">0</span>
+                        <label>Review</label>
+                    </div>
+                    <div class="stat">
+                        <span id="remainingCount">40</span>
+                        <label>Remaining</label>
+                    </div>
+                </div>
+                
+                <button id="finishBtn" class="btn-success" onclick="finishQuiz()" style="display:none;">
+                    Finish Quiz
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h3>Confirm Action</h3>
+            <p id="confirmMessage"></p>
+            <div class="modal-actions">
+                <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+                <button id="confirmBtn" class="btn-primary">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Loading questions...</p>
+    </div>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>

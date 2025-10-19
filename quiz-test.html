@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Demo Test</title>
+    <style>
+        body { padding: 20px; font-family: Arial, sans-serif; }
+        .btn { 
+            padding: 15px 25px; 
+            margin: 10px; 
+            cursor: pointer; 
+            background: #007bff; 
+            color: white; 
+            border: none; 
+            border-radius: 8px; 
+            font-size: 16px;
+            display: block;
+            width: 300px;
+        }
+        .btn:hover { background: #0056b3; }
+        .debug { 
+            margin-top: 20px; 
+            padding: 15px; 
+            background: #f8f9fa; 
+            border-radius: 8px; 
+            border-left: 4px solid #007bff;
+        }
+        .success { border-left-color: #28a745; background: #d4edda; }
+        .warning { border-left-color: #ffc107; background: #fff3cd; }
+    </style>
+</head>
+<body>
+    <h1>🚀 Quiz Demo Test</h1>
+    <p>Test demo mode dan akses quiz langsung:</p>
+    
+    <button class="btn" onclick="setupDemo()">1. Setup Demo Mode</button>
+    <button class="btn" onclick="goToQuiz()">2. Go to Quiz (Beginner)</button>
+    <button class="btn" onclick="checkStatus()">3. Check Current Status</button>
+    <button class="btn" onclick="clearAll()">4. Clear All Data</button>
+    
+    <div id="debug" class="debug">
+        Click button di atas untuk test demo mode...
+    </div>
+
+    <script>
+        function log(message, type = 'info') {
+            const debugEl = document.getElementById('debug');
+            debugEl.innerHTML += `<br><strong>${new Date().toLocaleTimeString()}:</strong> ${message}`;
+            debugEl.className = `debug ${type}`;
+            console.log(message);
+        }
+
+        function setupDemo() {
+            try {
+                // Clear existing data
+                localStorage.clear();
+                
+                // Set demo mode
+                localStorage.setItem('token', 'demo-token-' + Date.now());
+                localStorage.setItem('userEmail', 'demo@test.com');
+                localStorage.setItem('isDemo', 'true');
+                localStorage.setItem('demoProgress', JSON.stringify({
+                    beginner: 0, 
+                    intermediate: 0, 
+                    advanced: 0
+                }));
+                
+                log('✅ Demo mode setup berhasil!', 'success');
+                log('📄 Token: ' + localStorage.getItem('token'));
+                log('👤 Email: ' + localStorage.getItem('userEmail'));
+                log('🎮 isDemo: ' + localStorage.getItem('isDemo'));
+                
+            } catch (error) {
+                log('❌ Setup demo gagal: ' + error.message, 'warning');
+            }
+        }
+
+        function goToQuiz() {
+            const hasToken = localStorage.getItem('token');
+            const isDemo = localStorage.getItem('isDemo');
+            
+            if (!hasToken && !isDemo) {
+                log('⚠️ Demo mode belum diset! Klik "Setup Demo Mode" dulu.', 'warning');
+                return;
+            }
+            
+            log('🎯 Redirect ke quiz page...', 'success');
+            setTimeout(() => {
+                window.location.href = '/quiz?level=beginner';
+            }, 1000);
+        }
+
+        function checkStatus() {
+            log('=== Current Status ===');
+            log('Token: ' + (localStorage.getItem('token') || 'NONE'));
+            log('Email: ' + (localStorage.getItem('userEmail') || 'NONE'));
+            log('isDemo: ' + (localStorage.getItem('isDemo') || 'NONE'));
+            log('Progress: ' + (localStorage.getItem('demoProgress') || 'NONE'));
+            
+            const hasAuth = localStorage.getItem('token') || localStorage.getItem('isDemo');
+            if (hasAuth) {
+                log('✅ Authentication ready!', 'success');
+            } else {
+                log('❌ No authentication found', 'warning');
+            }
+        }
+
+        function clearAll() {
+            localStorage.clear();
+            log('🗑️ All data cleared', 'warning');
+        }
+
+        // Auto check status on load
+        setTimeout(checkStatus, 500);
+    </script>
+</body>
+</html>

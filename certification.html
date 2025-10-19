@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate - HTML Practice Hub</title>
+    <meta name="description" content="View and print your HTML mastery certificate">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar no-print">
+        <div class="nav-container">
+            <h1 class="logo">HTML Practice Hub</h1>
+            <div class="nav-actions">
+                <a href="index.html" class="btn-secondary">← Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Certificate Display -->
+        <div id="certificateContainer" class="certificate-container" style="display:none;">
+            <div class="certificate">
+                <div class="certificate-border">
+                    <div class="certificate-header">
+                        <div class="certificate-logo">
+                            <span class="logo-icon">🎓</span>
+                            <span class="logo-text">HTML Practice Hub</span>
+                        </div>
+                        <h1 class="certificate-title">Certificate of Completion</h1>
+                        <div class="certificate-subtitle">HTML Mastery Program</div>
+                    </div>
+
+                    <div class="certificate-body">
+                        <div class="certificate-text">
+                            <p class="awarded-text">This is to certify that</p>
+                            <h2 id="certificateName" class="recipient-name">[User Name]</h2>
+                            <p class="completion-text">
+                                has successfully completed the HTML Practice Hub mastery program
+                                and has demonstrated proficiency in HTML fundamentals, 
+                                intermediate concepts, and advanced practices.
+                            </p>
+                        </div>
+
+                        <div class="certificate-scores">
+                            <h3>Achievement Scores</h3>
+                            <div class="score-grid">
+                                <div class="score-item">
+                                    <div class="score-level">Beginner</div>
+                                    <div id="beginnerCertScore" class="score-value">--</div>
+                                </div>
+                                <div class="score-item">
+                                    <div class="score-level">Intermediate</div>
+                                    <div id="intermediateCertScore" class="score-value">--</div>
+                                </div>
+                                <div class="score-item">
+                                    <div class="score-level">Advanced</div>
+                                    <div id="advancedCertScore" class="score-value">--</div>
+                                </div>
+                            </div>
+                            <div class="overall-score">
+                                <span>Overall Mastery: </span>
+                                <span id="overallScore" class="overall-value">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="certificate-footer">
+                        <div class="signature-section">
+                            <div class="signature">
+                                <div class="signature-line"></div>
+                                <p>HTML Practice Hub</p>
+                                <p class="signature-title">Certification Authority</p>
+                            </div>
+                            <div class="certificate-date">
+                                <p>Awarded on</p>
+                                <p id="certificateDate" class="date-value">[Date]</p>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-id">
+                            <p>Certificate ID: <span id="certificateId">HPH-[ID]</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Display (if not qualified) -->
+        <div id="progressContainer" class="progress-container">
+            <div class="progress-header">
+                <h2>🎯 Your Certification Progress</h2>
+                <p>Complete all three levels with 80% or higher to earn your certificate</p>
+            </div>
+
+            <div class="certification-progress">
+                <div class="level-progress-card">
+                    <div class="level-header">
+                        <span class="level-icon">🌱</span>
+                        <h3>Beginner Level</h3>
+                        <span id="beginnerStatus" class="status-badge">Not Started</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="beginnerProgressBar" class="progress-fill"></div>
+                    </div>
+                    <div class="progress-details">
+                        <span id="beginnerProgressScore">0%</span>
+                        <span class="requirement">Requirement: 80%</span>
+                    </div>
+                </div>
+
+                <div class="level-progress-card">
+                    <div class="level-header">
+                        <span class="level-icon">🚀</span>
+                        <h3>Intermediate Level</h3>
+                        <span id="intermediateStatus" class="status-badge">Locked</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="intermediateProgressBar" class="progress-fill"></div>
+                    </div>
+                    <div class="progress-details">
+                        <span id="intermediateProgressScore">0%</span>
+                        <span class="requirement">Requirement: 80%</span>
+                    </div>
+                </div>
+
+                <div class="level-progress-card">
+                    <div class="level-header">
+                        <span class="level-icon">⭐</span>
+                        <h3>Advanced Level</h3>
+                        <span id="advancedStatus" class="status-badge">Locked</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="advancedProgressBar" class="progress-fill"></div>
+                    </div>
+                    <div class="progress-details">
+                        <span id="advancedProgressScore">0%</span>
+                        <span class="requirement">Requirement: 80%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="encouragement-section">
+                <h3>💪 Keep Going!</h3>
+                <div id="nextSteps" class="next-steps">
+                    <!-- Dynamic encouragement messages -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="certification-actions no-print">
+            <a href="index.html" class="btn-secondary">
+                🏠 Back to Home
+            </a>
+            
+            <button id="printBtn" class="btn-primary" onclick="printCertificate()" style="display:none;">
+                🖨️ Print Certificate
+            </button>
+            
+            <button id="downloadBtn" class="btn-outline" onclick="downloadCertificate()" style="display:none;">
+                📥 Download PDF
+            </button>
+            
+            <button id="shareBtn" class="btn-outline" onclick="shareCertificate()" style="display:none;">
+                📤 Share Achievement
+            </button>
+
+            <div class="practice-links">
+                <a href="quiz.html?level=beginner" class="practice-link">Practice Beginner</a>
+                <a href="quiz.html?level=intermediate" class="practice-link">Practice Intermediate</a>
+                <a href="quiz.html?level=advanced" class="practice-link">Practice Advanced</a>
+            </div>
+        </div>
+
+        <!-- Statistics Section -->
+        <div class="stats-section no-print">
+            <h3>📊 Your Learning Statistics</h3>
+            <div id="learningStats" class="stats-grid">
+                <!-- Stats will be populated here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Share Modal -->
+    <div id="shareModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h3>🎉 Share Your Achievement!</h3>
+            <p>Congratulations on earning your HTML mastery certificate!</p>
+            <div class="share-options">
+                <textarea id="shareText" readonly></textarea>
+                <div class="share-buttons">
+                    <button class="btn-primary" onclick="copyShareText()">📋 Copy Text</button>
+                    <button class="btn-outline" onclick="shareTwitter()">🐦 Tweet</button>
+                    <button class="btn-outline" onclick="shareLinkedIn()">💼 LinkedIn</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn-secondary" onclick="closeShareModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Loading your progress...</p>
+    </div>
+
+    <script src="js/certification.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Test</title>
+    <style>
+        body { padding: 20px; font-family: Arial, sans-serif; }
+        .btn { padding: 10px 20px; margin: 10px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px; }
+        .debug { margin-top: 20px; padding: 10px; background: #f8f9fa; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Demo Mode Debug</h1>
+    
+    <button class="btn" onclick="testDemoMode()">Test Demo Mode</button>
+    <button class="btn" onclick="checkLocalStorage()">Check LocalStorage</button>
+    <button class="btn" onclick="clearLocalStorage()">Clear LocalStorage</button>
+    
+    <div id="debug" class="debug">
+        Ready to test...
+    </div>
+
+    <script>
+        function log(message) {
+            document.getElementById('debug').innerHTML += `<br>${message}`;
+            console.log(message);
+        }
+
+        function testDemoMode() {
+            log('Testing demo mode...');
+            
+            try {
+                // Create demo user session
+                const demoUser = {
+                    email: 'demo@htmlpractice.com',
+                    userId: 'demo',
+                    token: 'demo-token-' + Date.now(),
+                    isDemo: true
+                };
+                
+                // Store demo session
+                localStorage.setItem('token', demoUser.token);
+                localStorage.setItem('userEmail', demoUser.email);
+                localStorage.setItem('isDemo', 'true');
+                
+                // Set demo progress
+                const demoProgress = {
+                    beginner: 85,
+                    intermediate: 0,
+                    advanced: 0
+                };
+                
+                localStorage.setItem('demoProgress', JSON.stringify(demoProgress));
+                
+                log('✅ Demo mode setup successful!');
+                log(`Token: ${demoUser.token}`);
+                log(`Email: ${demoUser.email}`);
+                log(`Progress: ${JSON.stringify(demoProgress)}`);
+                
+            } catch (error) {
+                log(`❌ Demo mode failed: ${error.message}`);
+            }
+        }
+
+        function checkLocalStorage() {
+            log('=== LocalStorage Contents ===');
+            log(`token: ${localStorage.getItem('token')}`);
+            log(`userEmail: ${localStorage.getItem('userEmail')}`);
+            log(`isDemo: ${localStorage.getItem('isDemo')}`);
+            log(`demoProgress: ${localStorage.getItem('demoProgress')}`);
+        }
+
+        function clearLocalStorage() {
+            localStorage.clear();
+            log('🗑️ LocalStorage cleared');
+        }
+    </script>
+</body>
+</html>

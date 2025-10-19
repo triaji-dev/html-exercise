@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Practice Hub - Master HTML with Hands-On Practice</title>
+    <meta name="description" content="Interactive platform for practicing HTML questions with progression system that unlocks levels based on performance.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">HTML Practice Hub</h1>
+            <div class="nav-actions">
+                <span id="userEmail" class="user-email"></span>
+                <button id="logoutBtn" class="btn-logout" style="display:none;">Logout</button>
+                <button id="loginBtn" class="btn-primary" style="display:none;">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="heroSection" style="display:none;">
+            <h2>Master HTML with Hands-On Practice</h2>
+            <p>Choose your difficulty level and start learning interactive HTML concepts</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">120+</span>
+                    <span class="stat-label">Questions</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Levels</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Practice</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Authentication Forms -->
+        <section id="authSection" class="auth-container">
+            <div class="auth-form" id="loginForm">
+                <h2>Welcome Back</h2>
+                <p class="form-subtitle">Sign in to continue your HTML learning journey</p>
+                
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </div>
+                
+                <button class="btn-primary btn-full" onclick="handleLogin()">
+                    Sign In
+                </button>
+                
+                <button class="btn-demo btn-full" onclick="enterDemoMode()">
+                    🚀 Try Demo (No Signup Required)
+                </button>
+                
+                <p class="form-switch">
+                    Don't have an account? 
+                    <a href="#" onclick="toggleAuthForm()">Create one</a>
+                </p>
+                
+                <div id="loginError" class="error-message"></div>
+            </div>
+
+            <div class="auth-form" id="registerForm" style="display:none;">
+                <h2>Get Started</h2>
+                <p class="form-subtitle">Create your account to start practicing HTML</p>
+                
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input type="email" id="registerEmail" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" placeholder="Create a password (min 6 characters)" required>
+                </div>
+                
+                <button class="btn-primary btn-full" onclick="handleRegister()">
+                    Create Account
+                </button>
+                
+                <button class="btn-demo btn-full" onclick="enterDemoMode()">
+                    🚀 Try Demo (No Signup Required)
+                </button>
+                
+                <p class="form-switch">
+                    Already have an account? 
+                    <a href="#" onclick="toggleAuthForm()">Sign in</a>
+                </p>
+                
+                <div id="registerError" class="error-message"></div>
+            </div>
+        </section>
+
+        <!-- Level Cards -->
+        <section class="levels" id="levelsSection" style="display:none;">
+            <div class="level-card" id="beginnerCard">
+                <div class="level-icon">🌱</div>
+                <h3>Beginner</h3>
+                <p>Start your HTML journey with basic tags and structure</p>
+                <div class="level-progress">
+                    <div class="progress-bar">
+                        <div id="beginnerProgress" class="progress-fill"></div>
+                    </div>
+                    <span id="beginnerScore" class="progress-text">Not started</span>
+                </div>
+                <a href="quiz.html?level=beginner" class="btn-primary">Start Quiz</a>
+            </div>
+
+            <div class="level-card locked" id="intermediateCard">
+                <div class="level-icon">🚀</div>
+                <h3>Intermediate</h3>
+                <p>Advance your skills with forms, tables, and attributes</p>
+                <div class="level-progress">
+                    <div class="progress-bar">
+                        <div id="intermediateProgress" class="progress-fill"></div>
+                    </div>
+                    <span id="intermediateScore" class="progress-text">Locked</span>
+                </div>
+                <a href="quiz.html?level=intermediate" class="btn-primary">Start Quiz</a>
+                <div class="unlock-requirement">
+                    <span>🔒 Requires 80% on Beginner</span>
+                </div>
+            </div>
+
+            <div class="level-card locked" id="advancedCard">
+                <div class="level-icon">⭐</div>
+                <h3>Advanced</h3>
+                <p>Master semantic HTML, accessibility, and best practices</p>
+                <div class="level-progress">
+                    <div class="progress-bar">
+                        <div id="advancedProgress" class="progress-fill"></div>
+                    </div>
+                    <span id="advancedScore" class="progress-text">Locked</span>
+                </div>
+                <a href="quiz.html?level=advanced" class="btn-primary">Start Quiz</a>
+                <div class="unlock-requirement">
+                    <span>🔒 Requires 80% on Intermediate</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificate CTA -->
+        <section class="certificate-cta" id="certificateCta" style="display:none;">
+            <div class="cta-content">
+                <h3>🎓 Ready for Your Certificate?</h3>
+                <p>Complete all three levels with 80% or higher to earn your HTML mastery certificate!</p>
+                <a href="certification.html" class="btn-secondary">View Certificate Status</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 HTML Practice Hub. Master HTML with confidence.</p>
+            <div class="footer-links">
+                <a href="#" onclick="showAbout()">About</a>
+                <a href="#" onclick="showHelp()">Help</a>
+                <a href="certification.html">Certificate</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading overlay -->
+    <div id="loadingOverlay" class="loading-overlay" style="display:none;">
+        <div class="loading-spinner"></div>
+        <p>Loading your progress...</p>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

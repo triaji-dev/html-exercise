@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "b001",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "What does HTML stand for?",
+    "options": [
+      "- A) Hyper Text Markup Language",
+      "- B) High Tech Modern Language",
+      "- C) Home Tool Markup Language",
+      "- D) Hyperlinks and Text Markup Language"
+    ],
+    "correctAnswer": "- A) Hyper Text Markup Language",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b002",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "Which tag is used to define the main heading of a webpage?",
+    "options": [
+      "- A) `<heading>`",
+      "- B) `<h1>`",
+      "- C) `<head>`",
+      "- D) `<header>`"
+    ],
+    "correctAnswer": "- A) `<heading>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b003",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "What is the correct way to add a comment in HTML?",
+    "options": [
+      "- A) `// This is a comment`",
+      "- B) `/* This is a comment */`",
+      "- C) `<!-- This is a comment -->`",
+      "- D) `# This is a comment`"
+    ],
+    "correctAnswer": "- A) `// This is a comment`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b004",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "Which tag is used to create a line break?",
+    "options": [
+      "- A) `<break>`",
+      "- B) `<lb>`",
+      "- C) `<br>`",
+      "- D) `<line>`"
+    ],
+    "correctAnswer": "- A) `<break>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b005",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "What is the correct syntax to create an unordered list in HTML?",
+    "options": [
+      "- A) `<list>`",
+      "- B) `<ul>`",
+      "- C) `<ol>`",
+      "- D) `<li>`"
+    ],
+    "correctAnswer": "- A) `<list>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b006",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "Which attribute is used to specify the URL of an image in an `<img>` tag?",
+    "options": [
+      "- A) `href`",
+      "- B) `src`",
+      "- C) `url`",
+      "- D) `link`"
+    ],
+    "correctAnswer": "- A) `href`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b007",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "What is the purpose of the `<title>` tag?",
+    "options": [
+      "- A) To display the main heading on the page",
+      "- B) To specify the title that appears in the browser tab",
+      "- C) To create a heading in the document",
+      "- D) To add a comment to the page"
+    ],
+    "correctAnswer": "- A) To display the main heading on the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b008",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "Which tag is used to create a hyperlink?",
+    "options": [
+      "- A) `<link>`",
+      "- B) `<href>`",
+      "- C) `<a>`",
+      "- D) `<url>`"
+    ],
+    "correctAnswer": "- A) `<link>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b009",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "What does the `alt` attribute do in an `<img>` tag?",
+    "options": [
+      "- A) It makes the image larger",
+      "- B) It provides alternative text if the image cannot be displayed",
+      "- C) It changes the image color",
+      "- D) It adds a border to the image"
+    ],
+    "correctAnswer": "- A) It makes the image larger",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b010",
+    "level": "beginner",
+    "topic": "Images & Links",
+    "question": "Which tag is used to create a table?",
+    "options": [
+      "- A) `<table>`",
+      "- B) `<tab>`",
+      "- C) `<tbl>`",
+      "- D) `<data>`"
+    ],
+    "correctAnswer": "- A) `<table>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "b011",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the difference between `<ol>` and `<ul>`?",
+    "options": [
+      "- A) They are the same thing",
+      "- B) `<ol>` creates an ordered list, `<ul>` creates an unordered list",
+      "- C) `<ol>` is for opening links, `<ul>` is for uploading",
+      "- D) There is no difference in their function"
+    ],
+    "correctAnswer": "- A) They are the same thing",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b012",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag represents a paragraph in HTML?",
+    "options": [
+      "- A) `<p>`",
+      "- B) `<par>`",
+      "- C) `<paragraph>`",
+      "- D) `<text>`"
+    ],
+    "correctAnswer": "- A) `<p>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b013",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the correct way to make text bold in HTML?",
+    "options": [
+      "- A) `<b>text</b>` or `<strong>text</strong>`",
+      "- B) `<bold>text</bold>`",
+      "- C) `<thick>text</thick>`",
+      "- D) `<weight>text</weight>`"
+    ],
+    "correctAnswer": "- A) `<b>text</b>` or `<strong>text</strong>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b014",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag is used for making text italic?",
+    "options": [
+      "- A) `<it>`",
+      "- B) `<italic>`",
+      "- C) `<i>` or `<em>`",
+      "- D) `<slant>`"
+    ],
+    "correctAnswer": "- A) `<it>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b015",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the purpose of the `<head>` tag?",
+    "options": [
+      "- A) To display a heading on the page",
+      "- B) To contain metadata and information about the document",
+      "- C) To create the main content area",
+      "- D) To define a header section"
+    ],
+    "correctAnswer": "- A) To display a heading on the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b016",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag is used to create a form?",
+    "options": [
+      "- A) `<input>`",
+      "- B) `<form>`",
+      "- C) `<field>`",
+      "- D) `<data>`"
+    ],
+    "correctAnswer": "- A) `<input>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b017",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the correct structure of an HTML document?",
+    "options": [
+      "- A) `<html><body><head></head></body></html>`",
+      "- B) `<html><head></head><body></body></html>`",
+      "- C) `<body><html><head></head></html></body>`",
+      "- D) `<head><body><html></html></body></head>`"
+    ],
+    "correctAnswer": "- A) `<html><body><head></head></body></html>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b018",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which attribute specifies the action to be performed when a form is submitted?",
+    "options": [
+      "- A) `method`",
+      "- B) `action`",
+      "- C) `submit`",
+      "- D) `target`"
+    ],
+    "correctAnswer": "- A) `method`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b019",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What type of input field is used for passwords?",
+    "options": [
+      "- A) `<input type=\"text\">`",
+      "- B) `<input type=\"password\">`",
+      "- C) `<input type=\"secret\">`",
+      "- D) `<input type=\"secure\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"text\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b020",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag is used to insert a background image in HTML?",
+    "options": [
+      "- A) `<img>` tag",
+      "- B) Using CSS `background-image` property",
+      "- C) `<background>` tag",
+      "- D) `<image>` tag"
+    ],
+    "correctAnswer": "- A) `<img>` tag",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b021",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the correct tag for an HTML5 doctype declaration?",
+    "options": [
+      "- A) `<!DOCTYPE HTML>`",
+      "- B) `<!DOCTYPE html>`",
+      "- C) `<!doctype>`",
+      "- D) Both A and B are correct"
+    ],
+    "correctAnswer": "- A) `<!DOCTYPE HTML>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b022",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How many heading tags are available in HTML?",
+    "options": [
+      "- A) 4",
+      "- B) 5",
+      "- C) 6",
+      "- D) 7"
+    ],
+    "correctAnswer": "- A) 4",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b023",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the use of the `<hr>` tag?",
+    "options": [
+      "- A) To create a hyperlink",
+      "- B) To create a horizontal rule/line",
+      "- C) To create a header",
+      "- D) To create a heading"
+    ],
+    "correctAnswer": "- A) To create a hyperlink",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b024",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag is used to create a submit button in a form?",
+    "options": [
+      "- A) `<button type=\"submit\">`",
+      "- B) `<input type=\"submit\">`",
+      "- C) Both A and B",
+      "- D) `<submit>`"
+    ],
+    "correctAnswer": "- A) `<button type=\"submit\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b025",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What does the `name` attribute do in an input field?",
+    "options": [
+      "- A) It displays the name of the input",
+      "- B) It identifies the input when the form is submitted",
+      "- C) It adds a label to the input",
+      "- D) It styles the input"
+    ],
+    "correctAnswer": "- A) It displays the name of the input",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b026",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag is used to display preformatted text?",
+    "options": [
+      "- A) `<formatted>`",
+      "- B) `<pre>`",
+      "- C) `<code>`",
+      "- D) `<text>`"
+    ],
+    "correctAnswer": "- A) `<formatted>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b027",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What is the purpose of the `<address>` tag?",
+    "options": [
+      "- A) To define an address for mailing",
+      "- B) To define contact information",
+      "- C) To display an address on the page",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To define an address for mailing",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b028",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "Which tag is used to define a cell within a table row?",
+    "options": [
+      "- A) `<tr>`",
+      "- B) `<th>`",
+      "- C) `<td>`",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) `<tr>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b029",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you define a table header row?",
+    "options": [
+      "- A) `<thead>`",
+      "- B) `<th>`",
+      "- C) `<tr>`",
+      "- D) `<header>`"
+    ],
+    "correctAnswer": "- A) `<thead>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b030",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What does the `value` attribute do in an input field?",
+    "options": [
+      "- A) It sets the initial value of the input",
+      "- B) It sets the minimum value",
+      "- C) It validates the input",
+      "- D) It disables the input"
+    ],
+    "correctAnswer": "- A) It sets the initial value of the input",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b031",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "Which attribute is used to specify a default value in a textarea?",
+    "options": [
+      "- A) `value`",
+      "- B) `default`",
+      "- C) The text goes between the opening and closing tags",
+      "- D) `placeholder`"
+    ],
+    "correctAnswer": "- A) `value`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b032",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What is the purpose of the `placeholder` attribute?",
+    "options": [
+      "- A) To set a default value",
+      "- B) To display hint text inside the input field",
+      "- C) To hide the input field",
+      "- D) To validate the input"
+    ],
+    "correctAnswer": "- A) To set a default value",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b033",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "How do you create a checkbox input?",
+    "options": [
+      "- A) `<input type=\"box\">`",
+      "- B) `<input type=\"checkbox\">`",
+      "- C) `<checkbox>`",
+      "- D) `<input type=\"check\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"box\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b034",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What is the difference between a checkbox and a radio button?",
+    "options": [
+      "- A) They are the same",
+      "- B) Checkboxes allow multiple selections, radio buttons allow only one",
+      "- C) Radio buttons allow multiple selections, checkboxes allow only one",
+      "- D) Radio buttons are only for forms"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b035",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "How do you create a text area in HTML?",
+    "options": [
+      "- A) `<input type=\"textarea\">`",
+      "- B) `<textarea>`",
+      "- C) `<text>`",
+      "- D) `<area>`"
+    ],
+    "correctAnswer": "- A) `<input type=\"textarea\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b036",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What does the `cols` attribute do in a textarea?",
+    "options": [
+      "- A) It sets the height",
+      "- B) It sets the number of columns/width",
+      "- C) It sets the color",
+      "- D) It sets the number of rows"
+    ],
+    "correctAnswer": "- A) It sets the height",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b037",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What does the `rows` attribute do in a textarea?",
+    "options": [
+      "- A) It sets the width",
+      "- B) It sets the number of rows/height",
+      "- C) It sets the background color",
+      "- D) It sets the font size"
+    ],
+    "correctAnswer": "- A) It sets the width",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b038",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "How do you create a dropdown select list?",
+    "options": [
+      "- A) `<dropdown>`",
+      "- B) `<list>`",
+      "- C) `<select>` and `<option>`",
+      "- D) `<combo>`"
+    ],
+    "correctAnswer": "- A) `<dropdown>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b039",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "Which tag represents a list item?",
+    "options": [
+      "- A) `<item>`",
+      "- B) `<li>`",
+      "- C) `<list>`",
+      "- D) `<l>`"
+    ],
+    "correctAnswer": "- A) `<item>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b040",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What is the correct way to link an external CSS file?",
+    "options": [
+      "- A) `<link rel=\"stylesheet\" href=\"style.css\">`",
+      "- B) `<css href=\"style.css\">`",
+      "- C) `<style src=\"style.css\">`",
+      "- D) `<stylesheet href=\"style.css\">`"
+    ],
+    "correctAnswer": "- A) `<link rel=\"stylesheet\" href=\"style.css\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b041",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "Which tag is used to define inline styles?",
+    "options": [
+      "- A) `<css>`",
+      "- B) `<style>`",
+      "- C) `<inline>`",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) `<css>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b042",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "What is the `lang` attribute used for?",
+    "options": [
+      "- A) To specify the programming language",
+      "- B) To specify the language of the content",
+      "- C) To translate content",
+      "- D) To change the text direction"
+    ],
+    "correctAnswer": "- A) To specify the programming language",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b043",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "How do you specify the character encoding in HTML5?",
+    "options": [
+      "- A) `<meta charset=\"UTF-8\">`",
+      "- B) `<charset>UTF-8</charset>`",
+      "- C) `<encoding>UTF-8</encoding>`",
+      "- D) `<meta encoding=\"UTF-8\">`"
+    ],
+    "correctAnswer": "- A) `<meta charset=\"UTF-8\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b044",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "Which tag is used to define a section with quoted text?",
+    "options": [
+      "- A) `<quote>`",
+      "- B) `<blockquote>`",
+      "- C) `<quotation>`",
+      "- D) `<q>`"
+    ],
+    "correctAnswer": "- A) `<quote>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b045",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<span>` tag?",
+    "options": [
+      "- A) To create a line break",
+      "- B) To group inline elements for styling",
+      "- C) To create a division",
+      "- D) To create a paragraph"
+    ],
+    "correctAnswer": "- A) To create a line break",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b046",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<div>` tag?",
+    "options": [
+      "- A) To create a line break",
+      "- B) To divide the page into sections",
+      "- C) To create a container for grouping elements",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create a line break",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b047",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "How do you add an ID to an HTML element?",
+    "options": [
+      "- A) `<tag id=\"name\">`",
+      "- B) `<tag class=\"name\">`",
+      "- C) `<tag name=\"id\">`",
+      "- D) `<tag identifier=\"name\">`"
+    ],
+    "correctAnswer": "- A) `<tag id=\"name\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b048",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "How do you add a class to an HTML element?",
+    "options": [
+      "- A) `<tag class=\"name\">`",
+      "- B) `<tag id=\"name\">`",
+      "- C) `<tag className=\"name\">`",
+      "- D) `<tag style=\"name\">`"
+    ],
+    "correctAnswer": "- A) `<tag class=\"name\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b049",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `id` attribute?",
+    "options": [
+      "- A) To group multiple elements",
+      "- B) To uniquely identify an element",
+      "- C) To add styling to an element",
+      "- D) To create links"
+    ],
+    "correctAnswer": "- A) To group multiple elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b050",
+    "level": "beginner",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `class` attribute?",
+    "options": [
+      "- A) To uniquely identify an element",
+      "- B) To group multiple elements with the same class",
+      "- C) To create links",
+      "- D) To add metadata"
+    ],
+    "correctAnswer": "- A) To uniquely identify an element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "b051",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you add a title/tooltip to an element?",
+    "options": [
+      "- A) `<tag tooltip=\"text\">`",
+      "- B) `<tag title=\"text\">`",
+      "- C) `<tag hint=\"text\">`",
+      "- D) `<tag tip=\"text\">`"
+    ],
+    "correctAnswer": "- A) `<tag tooltip=\"text\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b052",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What does the `disabled` attribute do?",
+    "options": [
+      "- A) It hides the element",
+      "- B) It removes the element from the page",
+      "- C) It disables an input field",
+      "- D) It changes the color of the element"
+    ],
+    "correctAnswer": "- A) It hides the element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b053",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the purpose of the `readonly` attribute?",
+    "options": [
+      "- A) It hides the input field",
+      "- B) It makes the input field cannot be edited",
+      "- C) It disables the input field",
+      "- D) It removes the input field"
+    ],
+    "correctAnswer": "- A) It hides the input field",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b054",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you open a link in a new tab?",
+    "options": [
+      "- A) `<a href=\"url\" new>`",
+      "- B) `<a href=\"url\" target=\"blank\">`",
+      "- C) `<a href=\"url\" target=\"_blank\">`",
+      "- D) `<a href=\"url\" newtab>`"
+    ],
+    "correctAnswer": "- A) `<a href=\"url\" new>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b055",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you create a link to an email address?",
+    "options": [
+      "- A) `<a href=\"email@example.com\">`",
+      "- B) `<a href=\"mailto:email@example.com\">`",
+      "- C) `<a email=\"email@example.com\">`",
+      "- D) `<email href=\"email@example.com\">`"
+    ],
+    "correctAnswer": "- A) `<a href=\"email@example.com\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b056",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the purpose of the `<label>` tag?",
+    "options": [
+      "- A) To add a label to a page",
+      "- B) To associate text with form inputs",
+      "- C) To create a list",
+      "- D) To add metadata"
+    ],
+    "correctAnswer": "- A) To add a label to a page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b057",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the correct way to link an image as a link?",
+    "options": [
+      "- A) `<link><img src=\"image.jpg\"></link>`",
+      "- B) `<a href=\"url\"><img src=\"image.jpg\"></a>`",
+      "- C) `<img href=\"url\" src=\"image.jpg\">`",
+      "- D) `<image link=\"url\">`"
+    ],
+    "correctAnswer": "- A) `<link><img src=\"image.jpg\"></link>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b058",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you specify the size of an image?",
+    "options": [
+      "- A) `<img src=\"image.jpg\" size=\"100x100\">`",
+      "- B) `<img src=\"image.jpg\" width=\"100\" height=\"100\">`",
+      "- C) `<img src=\"image.jpg\" dimensions=\"100x100\">`",
+      "- D) `<img src=\"image.jpg\" scale=\"100\">`"
+    ],
+    "correctAnswer": "- A) `<img src=\"image.jpg\" size=\"100x100\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b059",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the purpose of the `<mark>` tag?",
+    "options": [
+      "- A) To create a bookmark",
+      "- B) To highlight text",
+      "- C) To mark a section",
+      "- D) To create a marker"
+    ],
+    "correctAnswer": "- A) To create a bookmark",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b060",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "Which tag is used to define subscript text?",
+    "options": [
+      "- A) `<sub>`",
+      "- B) `<subscript>`",
+      "- C) `<lower>`",
+      "- D) `<script>`"
+    ],
+    "correctAnswer": "- A) `<sub>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b061",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "Which tag is used to define superscript text?",
+    "options": [
+      "- A) `<sup>`",
+      "- B) `<superscript>`",
+      "- C) `<upper>`",
+      "- D) `<super>`"
+    ],
+    "correctAnswer": "- A) `<sup>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b062",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What is the purpose of the `<del>` tag?",
+    "options": [
+      "- A) To delete content from the page",
+      "- B) To represent deleted or removed text",
+      "- C) To delete an HTML element",
+      "- D) To hide content"
+    ],
+    "correctAnswer": "- A) To delete content from the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b063",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What is the purpose of the `<ins>` tag?",
+    "options": [
+      "- A) To insert a new page",
+      "- B) To represent inserted text",
+      "- C) To insert HTML code",
+      "- D) To add an image"
+    ],
+    "correctAnswer": "- A) To insert a new page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b064",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "How do you define a definition list in HTML?",
+    "options": [
+      "- A) `<list type=\"definition\">`",
+      "- B) `<dl>`, `<dt>`, `<dd>`",
+      "- C) `<deflist>`",
+      "- D) `<definition>`"
+    ],
+    "correctAnswer": "- A) `<list type=\"definition\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b065",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What does `<dt>` tag represent?",
+    "options": [
+      "- A) Data table",
+      "- B) Definition term",
+      "- C) Data term",
+      "- D) Definition text"
+    ],
+    "correctAnswer": "- A) Data table",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b066",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What does `<dd>` tag represent?",
+    "options": [
+      "- A) Data definition",
+      "- B) Definition description",
+      "- C) Both A and B",
+      "- D) Data description"
+    ],
+    "correctAnswer": "- A) Data definition",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b067",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "How do you create a basic HTML structure?",
+    "options": [
+      "- A) Just write content inside `<body>`",
+      "- B) `<!DOCTYPE>`, `<html>`, `<head>`, `<body>`",
+      "- C) `<page>` wrapper",
+      "- D) There's no standard structure"
+    ],
+    "correctAnswer": "- A) Just write content inside `<body>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b068",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "What is the `<!DOCTYPE>` declaration?",
+    "options": [
+      "- A) A tag that defines content type",
+      "- B) A declaration that tells the browser what version of HTML the document uses",
+      "- C) A comment",
+      "- D) A metadata tag"
+    ],
+    "correctAnswer": "- A) A tag that defines content type",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b069",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "Should the `<!DOCTYPE>` declaration be in uppercase or lowercase?",
+    "options": [
+      "- A) Must be uppercase",
+      "- B) Must be lowercase",
+      "- C) Case doesn't matter in HTML5",
+      "- D) It should match the document"
+    ],
+    "correctAnswer": "- A) Must be uppercase",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b070",
+    "level": "beginner",
+    "topic": "Lists",
+    "question": "How do you embed a video in HTML5?",
+    "options": [
+      "- A) `<video>`",
+      "- B) `<media>`",
+      "- C) `<embed>`",
+      "- D) `<video>` tag with `<source>`"
+    ],
+    "correctAnswer": "- A) `<video>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "b071",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "How do you embed an audio file in HTML5?",
+    "options": [
+      "- A) `<audio>`",
+      "- B) `<sound>`",
+      "- C) `<media>`",
+      "- D) `<embed>`"
+    ],
+    "correctAnswer": "- A) `<audio>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b072",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What are the main attributes for the `<video>` tag?",
+    "options": [
+      "- A) `src`, `width`, `height`",
+      "- B) `src`, `autoplay`, `controls`, `width`, `height`",
+      "- C) `file`, `auto`, `show`",
+      "- D) `stream`, `play`, `display`"
+    ],
+    "correctAnswer": "- A) `src`, `width`, `height`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b073",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What is the `controls` attribute for in video/audio tags?",
+    "options": [
+      "- A) To control who can watch",
+      "- B) To display play, pause, and volume controls",
+      "- C) To control playback speed",
+      "- D) To add keyboard controls"
+    ],
+    "correctAnswer": "- A) To control who can watch",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b074",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What does the `autoplay` attribute do?",
+    "options": [
+      "- A) Automatically plays the media when the page loads",
+      "- B) Creates automatic subtitles",
+      "- C) Automatically adjusts size",
+      "- D) Automatically downloads the file"
+    ],
+    "correctAnswer": "- A) Automatically plays the media when the page loads",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b075",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What does the `loop` attribute do?",
+    "options": [
+      "- A) Repeats the media when it ends",
+      "- B) Creates a continuous scroll",
+      "- C) Loops through multiple files",
+      "- D) Enables looping controls"
+    ],
+    "correctAnswer": "- A) Repeats the media when it ends",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b076",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "How do you mute audio/video by default?",
+    "options": [
+      "- A) `<audio mute>`",
+      "- B) `<audio muted>`",
+      "- C) `<audio silence=\"true\">`",
+      "- D) `<audio volume=\"0\">`"
+    ],
+    "correctAnswer": "- A) `<audio mute>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b077",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<source>` tag?",
+    "options": [
+      "- A) To define the source of a link",
+      "- B) To specify multiple media sources for video/audio",
+      "- C) To source external stylesheets",
+      "- D) To source JavaScript files"
+    ],
+    "correctAnswer": "- A) To define the source of a link",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b078",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What attributes does the `<source>` tag have?",
+    "options": [
+      "- A) `href` and `type`",
+      "- B) `src` and `type`",
+      "- C) `source` and `format`",
+      "- D) `url` and `mime`"
+    ],
+    "correctAnswer": "- A) `href` and `type`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b079",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "How do you specify the MIME type for a video file?",
+    "options": [
+      "- A) `<video type=\"mp4\">`",
+      "- B) `<source src=\"video.mp4\" type=\"video/mp4\">`",
+      "- C) `<video format=\"video/mp4\">`",
+      "- D) `<source type=\"mp4\">`"
+    ],
+    "correctAnswer": "- A) `<video type=\"mp4\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b080",
+    "level": "beginner",
+    "topic": "Tables",
+    "question": "What is the correct MIME type for MP3 audio?",
+    "options": [
+      "- A) `audio/mp3`",
+      "- B) `audio/mpeg`",
+      "- C) `audio/mp4`",
+      "- D) `audio/wav`"
+    ],
+    "correctAnswer": "- A) `audio/mp3`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "b081",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you create a reset button in a form?",
+    "options": [
+      "- A) `<button type=\"reset\">`",
+      "- B) `<input type=\"reset\">`",
+      "- C) Both A and B",
+      "- D) `<reset>`"
+    ],
+    "correctAnswer": "- A) `<button type=\"reset\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b082",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What does a reset button do?",
+    "options": [
+      "- A) It resets the browser",
+      "- B) It clears all form fields to their default values",
+      "- C) It deletes the form",
+      "- D) It resets the page"
+    ],
+    "correctAnswer": "- A) It resets the browser",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b083",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you make an input field accept only numbers?",
+    "options": [
+      "- A) `<input type=\"number\">`",
+      "- B) `<input type=\"numeric\">`",
+      "- C) `<input type=\"int\">`",
+      "- D) `<input numbers-only>`"
+    ],
+    "correctAnswer": "- A) `<input type=\"number\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b084",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you create a date input field?",
+    "options": [
+      "- A) `<input type=\"date\">`",
+      "- B) `<input type=\"calendar\">`",
+      "- C) `<input type=\"datetime\">`",
+      "- D) `<input type=\"time\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"date\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b085",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you create a color picker input?",
+    "options": [
+      "- A) `<input type=\"color\">`",
+      "- B) `<input type=\"colorpicker\">`",
+      "- C) `<input type=\"palette\">`",
+      "- D) `<input type=\"css-color\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"color\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b086",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you create a slider input?",
+    "options": [
+      "- A) `<input type=\"slider\">`",
+      "- B) `<input type=\"range\">`",
+      "- C) `<input type=\"scroll\">`",
+      "- D) `<input type=\"bar\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"slider\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b087",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "What attributes can be used with a range input?",
+    "options": [
+      "- A) `min`, `max`, `step`",
+      "- B) `start`, `end`, `increment`",
+      "- C) `range-min`, `range-max`",
+      "- D) `value`, `limit`, `jump`"
+    ],
+    "correctAnswer": "- A) `min`, `max`, `step`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b088",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you specify a minimum value for a number input?",
+    "options": [
+      "- A) `<input type=\"number\" minimum=\"0\">`",
+      "- B) `<input type=\"number\" min=\"0\">`",
+      "- C) `<input type=\"number\" min-value=\"0\">`",
+      "- D) `<input type=\"number\" lower=\"0\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"number\" minimum=\"0\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b089",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you specify a maximum value for a number input?",
+    "options": [
+      "- A) `<input type=\"number\" maximum=\"100\">`",
+      "- B) `<input type=\"number\" max=\"100\">`",
+      "- C) `<input type=\"number\" max-value=\"100\">`",
+      "- D) `<input type=\"number\" upper=\"100\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"number\" maximum=\"100\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b090",
+    "level": "beginner",
+    "topic": "Forms",
+    "question": "How do you specify the number of decimal places in a number input?",
+    "options": [
+      "- A) `<input type=\"number\" decimals=\"2\">`",
+      "- B) `<input type=\"number\" decimal-places=\"2\">`",
+      "- C) `<input type=\"number\" step=\"0.01\">`",
+      "- D) `<input type=\"number\" precision=\"2\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"number\" decimals=\"2\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "b091",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the purpose of the `<noscript>` tag?",
+    "options": [
+      "- A) To write comments",
+      "- B) To display content when JavaScript is disabled",
+      "- C) To disable scripts",
+      "- D) To prevent script execution"
+    ],
+    "correctAnswer": "- A) To write comments",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b092",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the purpose of the `<small>` tag?",
+    "options": [
+      "- A) To display smaller text",
+      "- B) To define fine print or side comments",
+      "- C) To shrink an image",
+      "- D) To reduce padding"
+    ],
+    "correctAnswer": "- A) To display smaller text",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b093",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the difference between `<b>` and `<strong>`?",
+    "options": [
+      "- A) They are exactly the same",
+      "- B) `<b>` is just bold, `<strong>` implies importance",
+      "- C) `<strong>` is larger than `<b>`",
+      "- D) `<b>` is for headings, `<strong>` is for emphasis"
+    ],
+    "correctAnswer": "- A) They are exactly the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b094",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the difference between `<i>` and `<em>`?",
+    "options": [
+      "- A) They are exactly the same",
+      "- B) `<i>` is just italic, `<em>` implies emphasis",
+      "- C) `<em>` is larger than `<i>`",
+      "- D) `<i>` is for italics, `<em>` is for comments"
+    ],
+    "correctAnswer": "- A) They are exactly the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b095",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you create a non-breaking space in HTML?",
+    "options": [
+      "- A) A regular space character",
+      "- B) `&nbsp;`",
+      "- C) `&space;`",
+      "- D) `\\n`"
+    ],
+    "correctAnswer": "- A) A regular space character",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b096",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you display the less than symbol (<) in HTML?",
+    "options": [
+      "- A) `<`",
+      "- B) `&lt;`",
+      "- C) `\\<`",
+      "- D) `&less;`"
+    ],
+    "correctAnswer": "- A) `<`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b097",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you display the greater than symbol (>) in HTML?",
+    "options": [
+      "- A) `>`",
+      "- B) `&gt;`",
+      "- C) `\\>`",
+      "- D) `&greater;`"
+    ],
+    "correctAnswer": "- A) `>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b098",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you display an ampersand (&) in HTML?",
+    "options": [
+      "- A) `&`",
+      "- B) `&amp;`",
+      "- C) `\\&`",
+      "- D) `&and;`"
+    ],
+    "correctAnswer": "- A) `&`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b099",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "How do you display a copyright symbol (©) in HTML?",
+    "options": [
+      "- A) `©`",
+      "- B) `&copy;`",
+      "- C) `&copyright;`",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) `©`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "b100",
+    "level": "beginner",
+    "topic": "Text Formatting",
+    "question": "What is the correct way to write a copyright notice?",
+    "options": [
+      "- A) `Copyright 2024`",
+      "- B) `&copy; 2024`",
+      "- C) `(C) 2024`",
+      "- D) `(c) 2024`"
+    ],
+    "correctAnswer": "- A) `Copyright 2024`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_formatting.asp"
+  },
+  {
+    "id": "i101",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is semantic HTML?",
+    "options": [
+      "- A) HTML that uses JavaScript",
+      "- B) HTML tags that clearly describe their meaning to both the browser and developer",
+      "- C) HTML that uses CSS styling",
+      "- D) HTML that only uses div elements"
+    ],
+    "correctAnswer": "- A) HTML that uses JavaScript",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i102",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "Which of the following is a semantic HTML5 tag?",
+    "options": [
+      "- A) `<div>`",
+      "- B) `<span>`",
+      "- C) `<article>`",
+      "- D) `<container>`"
+    ],
+    "correctAnswer": "- A) `<div>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i103",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `<meta charset=\"UTF-8\">` tag?",
+    "options": [
+      "- A) To define the character encoding for the document",
+      "- B) To create metadata",
+      "- C) To link external stylesheets",
+      "- D) To specify the viewport"
+    ],
+    "correctAnswer": "- A) To define the character encoding for the document",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i104",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What does the `viewport` meta tag do?",
+    "options": [
+      "- A) It specifies how the page should be displayed on different devices",
+      "- B) It defines the background color",
+      "- C) It creates a viewing window for images",
+      "- D) It sets the page zoom level"
+    ],
+    "correctAnswer": "- A) It specifies how the page should be displayed on different devices",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i105",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the difference between block-level and inline elements?",
+    "options": [
+      "- A) Block elements always take up full width, inline elements only take up as much width as needed",
+      "- B) They are the same thing",
+      "- C) Block elements are smaller than inline elements",
+      "- D) Inline elements take up full width, block elements don't"
+    ],
+    "correctAnswer": "- A) Block elements always take up full width, inline elements only take up as much width as needed",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i106",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "Which tag is used to define the footer of a section or document?",
+    "options": [
+      "- A) `<bottom>`",
+      "- B) `<end>`",
+      "- C) `<footer>`",
+      "- D) `<section-end>`"
+    ],
+    "correctAnswer": "- A) `<bottom>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i107",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `<nav>` tag?",
+    "options": [
+      "- A) To create a navigation menu or navigation links",
+      "- B) To define the main content",
+      "- C) To create a navigation bar styled automatically",
+      "- D) To navigate between HTML documents"
+    ],
+    "correctAnswer": "- A) To create a navigation menu or navigation links",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i108",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "How do you create a dropdown list in HTML?",
+    "options": [
+      "- A) `<dropdown>`",
+      "- B) `<select>` and `<option>` tags",
+      "- C) `<list type=\"dropdown\">`",
+      "- D) `<combo>`"
+    ],
+    "correctAnswer": "- A) `<dropdown>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i109",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `required` attribute in form inputs?",
+    "options": [
+      "- A) To make the field visually required",
+      "- B) To ensure the field must be filled before form submission",
+      "- C) To highlight the field in red",
+      "- D) To disable the field"
+    ],
+    "correctAnswer": "- A) To make the field visually required",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i110",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "Which tag represents the main content of a document?",
+    "options": [
+      "- A) `<content>`",
+      "- B) `<main>`",
+      "- C) `<primary>`",
+      "- D) `<section>`"
+    ],
+    "correctAnswer": "- A) `<content>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i111",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "What is the difference between `<div>` and `<section>`?",
+    "options": [
+      "- A) They are exactly the same",
+      "- B) `<section>` is semantic and used to group related content, `<div>` is a generic container",
+      "- C) `<div>` is semantic, `<section>` is not",
+      "- D) `<section>` only works in HTML5"
+    ],
+    "correctAnswer": "- A) They are exactly the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i112",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "How do you add a label to a form input?",
+    "options": [
+      "- A) Using the `label` attribute in `<input>`",
+      "- B) Using the `<label>` tag with the `for` attribute",
+      "- C) Using the `title` attribute",
+      "- D) Labels are automatically added"
+    ],
+    "correctAnswer": "- A) Using the `label` attribute in `<input>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i113",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "What is the purpose of the `<datalist>` element?",
+    "options": [
+      "- A) To create a list of dates",
+      "- B) To provide autocomplete options for an input field",
+      "- C) To define a list of data",
+      "- D) To organize data in a table"
+    ],
+    "correctAnswer": "- A) To create a list of dates",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i114",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "Which attribute specifies the MIME type of a linked resource?",
+    "options": [
+      "- A) `type`",
+      "- B) `mime`",
+      "- C) `format`",
+      "- D) `content-type`"
+    ],
+    "correctAnswer": "- A) `type`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i115",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "What does the `defer` attribute do in a `<script>` tag?",
+    "options": [
+      "- A) It prevents the script from running",
+      "- B) It delays script execution until after the page has loaded",
+      "- C) It makes the script asynchronous",
+      "- D) It loads the script before other content"
+    ],
+    "correctAnswer": "- A) It prevents the script from running",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i116",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "How do you create a table cell that spans multiple columns?",
+    "options": [
+      "- A) Using the `span` attribute",
+      "- B) Using the `colspan` attribute",
+      "- C) Using the `width` attribute",
+      "- D) Using the `columns` attribute"
+    ],
+    "correctAnswer": "- A) Using the `span` attribute",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i117",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "What is the purpose of the `<fieldset>` tag?",
+    "options": [
+      "- A) To create a form field",
+      "- B) To group related form elements together",
+      "- C) To style form elements",
+      "- D) To validate form input"
+    ],
+    "correctAnswer": "- A) To create a form field",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i118",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "Which tag is used to define an abbreviation or acronym?",
+    "options": [
+      "- A) `<acronym>`",
+      "- B) `<abbr>`",
+      "- C) `<abbreviation>`",
+      "- D) `<short>`"
+    ],
+    "correctAnswer": "- A) `<acronym>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i119",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "What does the `async` attribute do in a `<script>` tag?",
+    "options": [
+      "- A) It runs the script synchronously",
+      "- B) It makes the script execute asynchronously while the page continues loading",
+      "- C) It delays script execution",
+      "- D) It disables the script"
+    ],
+    "correctAnswer": "- A) It runs the script synchronously",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i120",
+    "level": "intermediate",
+    "topic": "Lists",
+    "question": "How do you define multiple columns in an HTML table header row?",
+    "options": [
+      "- A) `<tr colspan=\"3\"><th></th></tr>`",
+      "- B) `<tr><th colspan=\"3\"></th></tr>`",
+      "- C) `<thead colspan=\"3\"></thead>`",
+      "- D) `<th columns=\"3\"></th>`"
+    ],
+    "correctAnswer": "- A) `<tr colspan=\"3\"><th></th></tr>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "i121",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<thead>` tag?",
+    "options": [
+      "- A) To define the header section of a table",
+      "- B) To create table headers",
+      "- C) To define the main heading",
+      "- D) To group header rows"
+    ],
+    "correctAnswer": "- A) To define the header section of a table",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i122",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<tbody>` tag?",
+    "options": [
+      "- A) To define the body content of a table",
+      "- B) To group body rows",
+      "- C) To create table data",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To define the body content of a table",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i123",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<tfoot>` tag?",
+    "options": [
+      "- A) To define the footer of a table",
+      "- B) To create footer rows",
+      "- C) To define the last row",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To define the footer of a table",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i124",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you create a table cell that spans multiple rows?",
+    "options": [
+      "- A) Using the `rowspan` attribute",
+      "- B) Using the `span` attribute",
+      "- C) Using the `rows` attribute",
+      "- D) Using the `height` attribute"
+    ],
+    "correctAnswer": "- A) Using the `rowspan` attribute",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i125",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the correct way to use the `<optgroup>` element?",
+    "options": [
+      "- A) To group options in a select list",
+      "- B) To create optional groups",
+      "- C) To disable options",
+      "- D) To separate select lists"
+    ],
+    "correctAnswer": "- A) To group options in a select list",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i126",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the `label` attribute in `<optgroup>` used for?",
+    "options": [
+      "- A) To label the options",
+      "- B) To display the group name",
+      "- C) To create labels for accessibility",
+      "- D) To name the group"
+    ],
+    "correctAnswer": "- A) To label the options",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i127",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `multiple` attribute on a select element?",
+    "options": [
+      "- A) To allow multiple pages",
+      "- B) To allow multiple selections from the list",
+      "- C) To create multiple select elements",
+      "- D) To multiply the options"
+    ],
+    "correctAnswer": "- A) To allow multiple pages",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i128",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you disable a specific option in a select list?",
+    "options": [
+      "- A) `<option disabled>`",
+      "- B) `<option disable>`",
+      "- C) `<option disabled=\"true\">`",
+      "- D) `<option enable=\"false\">`"
+    ],
+    "correctAnswer": "- A) `<option disabled>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i129",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `selected` attribute on an option?",
+    "options": [
+      "- A) To highlight the option",
+      "- B) To set it as the default selected option",
+      "- C) To make it selectable",
+      "- D) To change its color"
+    ],
+    "correctAnswer": "- A) To highlight the option",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i130",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the `accept` attribute used for in file input?",
+    "options": [
+      "- A) To accept certain file types",
+      "- B) To specify which file types are accepted",
+      "- C) To enable file upload",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To accept certain file types",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i131",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you restrict file input to accept only image files?",
+    "options": [
+      "- A) `<input type=\"file\" accept=\"images\">`",
+      "- B) `<input type=\"file\" accept=\"image/*\">`",
+      "- C) `<input type=\"file\" accept=\".jpg, .png\">`",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) `<input type=\"file\" accept=\"images\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i132",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the `multiple` attribute used for in file input?",
+    "options": [
+      "- A) To allow multiple file uploads at once",
+      "- B) To select multiple files in one dialog",
+      "- C) Both A and B",
+      "- D) To increase file size limit"
+    ],
+    "correctAnswer": "- A) To allow multiple file uploads at once",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i133",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<legend>` tag?",
+    "options": [
+      "- A) To create a legend for a map",
+      "- B) To define the title or caption of a fieldset",
+      "- C) To create a list legend",
+      "- D) To add descriptive text"
+    ],
+    "correctAnswer": "- A) To create a legend for a map",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i134",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<meter>` tag?",
+    "options": [
+      "- A) To measure distances",
+      "- B) To display a scalar measurement within a known range",
+      "- C) To measure performance",
+      "- D) To create a gauge"
+    ],
+    "correctAnswer": "- A) To measure distances",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i135",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<progress>` tag?",
+    "options": [
+      "- A) To show progress of a task",
+      "- B) To display download progress",
+      "- C) To show completion percentage",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To show progress of a task",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i136",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What attributes are used with the `<progress>` tag?",
+    "options": [
+      "- A) `max` and `value`",
+      "- B) `total` and `current`",
+      "- C) `complete` and `percent`",
+      "- D) `start` and `end`"
+    ],
+    "correctAnswer": "- A) `max` and `value`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i137",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<output>` tag?",
+    "options": [
+      "- A) To output content on the page",
+      "- B) To represent the result of a calculation",
+      "- C) To display form output",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To output content on the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i138",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the `for` attribute in the `<output>` tag used for?",
+    "options": [
+      "- A) To loop through data",
+      "- B) To specify which form elements the output relates to",
+      "- C) To create a reference",
+      "- D) To format the output"
+    ],
+    "correctAnswer": "- A) To loop through data",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i139",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you create an email input field?",
+    "options": [
+      "- A) `<input type=\"email\">`",
+      "- B) `<input type=\"mail\">`",
+      "- C) `<input type=\"e-mail\">`",
+      "- D) `<input type=\"electronic-mail\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"email\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i140",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you create a URL input field?",
+    "options": [
+      "- A) `<input type=\"url\">`",
+      "- B) `<input type=\"link\">`",
+      "- C) `<input type=\"website\">`",
+      "- D) `<input type=\"web\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"url\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i141",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you create a search input field?",
+    "options": [
+      "- A) `<input type=\"search\">`",
+      "- B) `<input type=\"find\">`",
+      "- C) `<input type=\"query\">`",
+      "- D) `<input type=\"lookup\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"search\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i142",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "How do you create a telephone input field?",
+    "options": [
+      "- A) `<input type=\"phone\">`",
+      "- B) `<input type=\"tel\">`",
+      "- C) `<input type=\"telephone\">`",
+      "- D) `<input type=\"mobile\">`"
+    ],
+    "correctAnswer": "- A) `<input type=\"phone\">`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i143",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `pattern` attribute in input fields?",
+    "options": [
+      "- A) To create a design pattern",
+      "- B) To specify a regular expression for validation",
+      "- C) To validate the input format",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create a design pattern",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i144",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What does `autocomplete=\"off\"` do?",
+    "options": [
+      "- A) It turns off the entire form",
+      "- B) It disables the browser's autocomplete suggestions",
+      "- C) It prevents autosaving",
+      "- D) It disables form validation"
+    ],
+    "correctAnswer": "- A) It turns off the entire form",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i145",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `autofocus` attribute?",
+    "options": [
+      "- A) To automatically focus on an element when the page loads",
+      "- B) To keep focus on an element",
+      "- C) To auto-focus the camera",
+      "- D) To change focus behavior"
+    ],
+    "correctAnswer": "- A) To automatically focus on an element when the page loads",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i146",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<time>` tag?",
+    "options": [
+      "- A) To display the current time",
+      "- B) To mark up dates and times in a machine-readable way",
+      "- C) To create a timer",
+      "- D) To display time zones"
+    ],
+    "correctAnswer": "- A) To display the current time",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i147",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the `datetime` attribute used for in the `<time>` tag?",
+    "options": [
+      "- A) To display a date and time",
+      "- B) To specify the machine-readable date/time",
+      "- C) To set the time zone",
+      "- D) To calculate time differences"
+    ],
+    "correctAnswer": "- A) To display a date and time",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i148",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<code>` tag?",
+    "options": [
+      "- A) To execute code",
+      "- B) To display computer code",
+      "- C) To write code in HTML",
+      "- D) To format code"
+    ],
+    "correctAnswer": "- A) To execute code",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i149",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<kbd>` tag?",
+    "options": [
+      "- A) To define keyboard input",
+      "- B) To display keyboard keys",
+      "- C) To represent keyboard text",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To define keyboard input",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i150",
+    "level": "intermediate",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<samp>` tag?",
+    "options": [
+      "- A) To display samples",
+      "- B) To represent sample output from a program",
+      "- C) To show computer output",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To display samples",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "i151",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What is the purpose of the `<var>` tag?",
+    "options": [
+      "- A) To define a variable in text",
+      "- B) To create a JavaScript variable",
+      "- C) To represent a variable or placeholder",
+      "- D) To define CSS variables"
+    ],
+    "correctAnswer": "- A) To define a variable in text",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i152",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What is the purpose of the `<cite>` tag?",
+    "options": [
+      "- A) To cite a source",
+      "- B) To mark up a reference or citation",
+      "- C) To create citations automatically",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To cite a source",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i153",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What is the relationship between `rel` and `href` attributes?",
+    "options": [
+      "- A) They are unrelated",
+      "- B) `rel` describes the relationship and `href` specifies the link",
+      "- C) `href` describes the relationship and `rel` specifies the link",
+      "- D) Only one should be used"
+    ],
+    "correctAnswer": "- A) They are unrelated",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i154",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What does `rel=\"stylesheet\"` mean?",
+    "options": [
+      "- A) The link is to a stylesheet",
+      "- B) The relationship is a stylesheet",
+      "- C) Both A and B",
+      "- D) It creates an internal stylesheet"
+    ],
+    "correctAnswer": "- A) The link is to a stylesheet",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i155",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What does `rel=\"alternate\"` mean?",
+    "options": [
+      "- A) The link is an alternative version",
+      "- B) It provides an alternate document",
+      "- C) Both A and B",
+      "- D) It alternates between pages"
+    ],
+    "correctAnswer": "- A) The link is an alternative version",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i156",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What does `rel=\"author\"` mean?",
+    "options": [
+      "- A) The link points to the document author",
+      "- B) It defines the author",
+      "- C) It creates an author reference",
+      "- D) It links to an author page"
+    ],
+    "correctAnswer": "- A) The link points to the document author",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i157",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What is the purpose of `rel=\"next\"` and `rel=\"prev\"`?",
+    "options": [
+      "- A) To navigate between pages",
+      "- B) To specify the next and previous pages in a series",
+      "- C) To create sequential links",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To navigate between pages",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i158",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What is the purpose of the `<base>` tag?",
+    "options": [
+      "- A) To define a base URL for all relative URLs",
+      "- B) To create a base element",
+      "- C) To set base styling",
+      "- D) To define base properties"
+    ],
+    "correctAnswer": "- A) To define a base URL for all relative URLs",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i159",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "Where should the `<base>` tag be placed?",
+    "options": [
+      "- A) In the `<body>`",
+      "- B) At the end of the page",
+      "- C) In the `<head>`",
+      "- D) Anywhere in the document"
+    ],
+    "correctAnswer": "- A) In the `<body>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i160",
+    "level": "intermediate",
+    "topic": "Images & Links",
+    "question": "What is the purpose of the `<link>` tag?",
+    "options": [
+      "- A) To create hyperlinks",
+      "- B) To link external resources like stylesheets",
+      "- C) To define relationships between documents",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create hyperlinks",
+    "w3schoolLink": "https://www.w3schools.com/html/html_images.asp"
+  },
+  {
+    "id": "i161",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<style>` tag?",
+    "options": [
+      "- A) To link to external styles",
+      "- B) To write internal CSS styles",
+      "- C) To define inline styles",
+      "- D) To import stylesheets"
+    ],
+    "correctAnswer": "- A) To link to external styles",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i162",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "Can you have multiple `<style>` tags in a document?",
+    "options": [
+      "- A) No, only one is allowed",
+      "- B) Yes, multiple style blocks are allowed",
+      "- C) Only in the head",
+      "- D) Only in older versions of HTML"
+    ],
+    "correctAnswer": "- A) No, only one is allowed",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i163",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<script>` tag?",
+    "options": [
+      "- A) To write HTML scripts",
+      "- B) To include JavaScript code or link to external JavaScript files",
+      "- C) To create server-side scripts",
+      "- D) To write CSS"
+    ],
+    "correctAnswer": "- A) To write HTML scripts",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i164",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "Where should JavaScript typically be placed?",
+    "options": [
+      "- A) Always in the `<head>`",
+      "- B) Always before the closing `</body>` tag",
+      "- C) Either location works, but placement affects performance",
+      "- D) Only in external files"
+    ],
+    "correctAnswer": "- A) Always in the `<head>`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i165",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the `type` attribute in the `<script>` tag?",
+    "options": [
+      "- A) To specify the script type",
+      "- B) To define the MIME type",
+      "- C) Usually \"text/javascript\" (implied in HTML5)",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To specify the script type",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i166",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the `src` attribute in the `<script>` tag used for?",
+    "options": [
+      "- A) To specify the source code",
+      "- B) To link to an external JavaScript file",
+      "- C) To define the script content",
+      "- D) To set the source URL"
+    ],
+    "correctAnswer": "- A) To specify the source code",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i167",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<noscript>` tag?",
+    "options": [
+      "- A) To prevent script execution",
+      "- B) To display content when JavaScript is disabled",
+      "- C) To disable all scripts",
+      "- D) To hide scripts"
+    ],
+    "correctAnswer": "- A) To prevent script execution",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i168",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<template>` tag?",
+    "options": [
+      "- A) To create page templates",
+      "- B) To hold HTML that is not rendered immediately",
+      "- C) To define reusable HTML blocks",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create page templates",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i169",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `data-*` attributes?",
+    "options": [
+      "- A) To store custom data in HTML elements",
+      "- B) To add metadata to elements",
+      "- C) To pass data to JavaScript",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To store custom data in HTML elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i170",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "How do you access a `data-*` attribute in JavaScript?",
+    "options": [
+      "- A) `element.data.name`",
+      "- B) `element.dataset.name`",
+      "- C) `element.getAttribute('data-name')`",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) `element.data.name`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i171",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `<article>` tag?",
+    "options": [
+      "- A) To create an article page",
+      "- B) To represent independent, self-contained content",
+      "- C) To display newspaper articles",
+      "- D) To format text"
+    ],
+    "correctAnswer": "- A) To create an article page",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i172",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `<aside>` tag?",
+    "options": [
+      "- A) To place content on the side",
+      "- B) To define content tangentially related to the main content",
+      "- C) To create a sidebar",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To place content on the side",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i173",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `<header>` tag?",
+    "options": [
+      "- A) To define the header of a document",
+      "- B) To create the top section of a page",
+      "- C) To contain introductory content",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To define the header of a document",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i174",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "Can you have multiple `<header>` tags on a page?",
+    "options": [
+      "- A) No, only one is allowed",
+      "- B) Yes, multiple headers can be used for different sections",
+      "- C) Only one in the document",
+      "- D) Only in HTML5"
+    ],
+    "correctAnswer": "- A) No, only one is allowed",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i175",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "Can you have multiple `<footer>` tags on a page?",
+    "options": [
+      "- A) No, only one is allowed",
+      "- B) Yes, multiple footers can be used for different sections",
+      "- C) Only one per page",
+      "- D) Not recommended"
+    ],
+    "correctAnswer": "- A) No, only one is allowed",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i176",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `<hgroup>` tag?",
+    "options": [
+      "- A) To group headings",
+      "- B) To group multiple heading levels",
+      "- C) To create heading hierarchies",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To group headings",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i177",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the difference between `<blockquote>` and `<q>`?",
+    "options": [
+      "- A) They are the same",
+      "- B) `<blockquote>` is for long quotes, `<q>` is for inline short quotes",
+      "- C) `<q>` is for long quotes, `<blockquote>` is for short",
+      "- D) Only one should be used"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i178",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the `cite` attribute in `<blockquote>` and `<q>` used for?",
+    "options": [
+      "- A) To cite the source URL",
+      "- B) To specify the source of the quote",
+      "- C) To create a citation",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To cite the source URL",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i179",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What is the purpose of the `wrap` attribute in a textarea?",
+    "options": [
+      "- A) To wrap text when submitting the form",
+      "- B) To enable/disable text wrapping",
+      "- C) To adjust word wrapping",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To wrap text when submitting the form",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i180",
+    "level": "intermediate",
+    "topic": "Semantic HTML",
+    "question": "What are the values for the `wrap` attribute in a textarea?",
+    "options": [
+      "- A) `wrap` and `nowrap`",
+      "- B) `on` and `off`",
+      "- C) `soft`, `hard`, and `off`",
+      "- D) `true` and `false`"
+    ],
+    "correctAnswer": "- A) `wrap` and `nowrap`",
+    "w3schoolLink": "https://www.w3schools.com/html/html5_semantic_elements.asp"
+  },
+  {
+    "id": "i181",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `spellcheck` attribute?",
+    "options": [
+      "- A) To check spelling automatically",
+      "- B) To enable or disable spell checking",
+      "- C) To fix spelling errors",
+      "- D) To ignore spelling"
+    ],
+    "correctAnswer": "- A) To check spelling automatically",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i182",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What values can the `spellcheck` attribute have?",
+    "options": [
+      "- A) `on` and `off`",
+      "- B) `true` and `false`",
+      "- C) `enabled` and `disabled`",
+      "- D) `yes` and `no`"
+    ],
+    "correctAnswer": "- A) `on` and `off`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i183",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `translate` attribute?",
+    "options": [
+      "- A) To enable translation",
+      "- B) To indicate whether content should be translated",
+      "- C) To translate text automatically",
+      "- D) To specify the language"
+    ],
+    "correctAnswer": "- A) To enable translation",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i184",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What values can the `translate` attribute have?",
+    "options": [
+      "- A) `yes` and `no`",
+      "- B) `on` and `off`",
+      "- C) `true` and `false`",
+      "- D) `auto` and `manual`"
+    ],
+    "correctAnswer": "- A) `yes` and `no`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i185",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `hidden` attribute?",
+    "options": [
+      "- A) To hide an element with CSS",
+      "- B) To remove an element from the document",
+      "- C) To hide an element semantically",
+      "- D) To make an element invisible"
+    ],
+    "correctAnswer": "- A) To hide an element with CSS",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i186",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `contextmenu` attribute?",
+    "options": [
+      "- A) To create a context menu",
+      "- B) To associate an element with a context menu",
+      "- C) To add right-click options",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create a context menu",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i187",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `draggable` attribute?",
+    "options": [
+      "- A) To make an element draggable",
+      "- B) To enable drag and drop functionality",
+      "- C) Both A and B",
+      "- D) To drag elements across the page"
+    ],
+    "correctAnswer": "- A) To make an element draggable",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i188",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What values can the `draggable` attribute have?",
+    "options": [
+      "- A) `on` and `off`",
+      "- B) `true`, `false`, and `auto`",
+      "- C) `yes` and `no`",
+      "- D) `enable` and `disable`"
+    ],
+    "correctAnswer": "- A) `on` and `off`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i189",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `dropzone` attribute?",
+    "options": [
+      "- A) To define a drop zone",
+      "- B) To specify where dragged items can be dropped",
+      "- C) To handle dropped files",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To define a drop zone",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i190",
+    "level": "intermediate",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `input` event?",
+    "options": [
+      "- A) To trigger when a user enters a form",
+      "- B) To trigger when the value of an input field changes",
+      "- C) To submit a form",
+      "- D) To validate input"
+    ],
+    "correctAnswer": "- A) To trigger when a user enters a form",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "i191",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `change` event?",
+    "options": [
+      "- A) To trigger when input value changes",
+      "- B) To trigger when an input loses focus after its value changes",
+      "- C) To modify the input",
+      "- D) To update the input"
+    ],
+    "correctAnswer": "- A) To trigger when input value changes",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i192",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `focus` event?",
+    "options": [
+      "- A) To set focus on an element",
+      "- B) To trigger when an element receives focus",
+      "- C) Both A and B",
+      "- D) To focus a camera"
+    ],
+    "correctAnswer": "- A) To set focus on an element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i193",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `blur` event?",
+    "options": [
+      "- A) To blur an image",
+      "- B) To trigger when an element loses focus",
+      "- C) To defocus an element",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To blur an image",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i194",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `submit` event on a form?",
+    "options": [
+      "- A) To trigger when a form is about to be submitted",
+      "- B) To prevent form submission",
+      "- C) To validate a form",
+      "- D) To send form data"
+    ],
+    "correctAnswer": "- A) To trigger when a form is about to be submitted",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i195",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `reset` event on a form?",
+    "options": [
+      "- A) To trigger when a form is reset",
+      "- B) To reset all form fields",
+      "- C) To trigger when the reset button is clicked",
+      "- D) Both A and C"
+    ],
+    "correctAnswer": "- A) To trigger when a form is reset",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i196",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the `step` attribute used for in number and range inputs?",
+    "options": [
+      "- A) To specify the increment between values",
+      "- B) To define how many steps are in a range",
+      "- C) To set the step size",
+      "- D) Both A and C"
+    ],
+    "correctAnswer": "- A) To specify the increment between values",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i197",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `formaction` attribute?",
+    "options": [
+      "- A) To override the form's action attribute",
+      "- B) To specify where to submit the form for that button",
+      "- C) To change the form target",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To override the form's action attribute",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i198",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `formmethod` attribute?",
+    "options": [
+      "- A) To override the form's method attribute",
+      "- B) To specify GET or POST for a specific button",
+      "- C) To change how the form is submitted",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To override the form's method attribute",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i199",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `formnovalidate` attribute?",
+    "options": [
+      "- A) To disable form validation for a specific button",
+      "- B) To submit without validation",
+      "- C) To bypass required fields",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To disable form validation for a specific button",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "i200",
+    "level": "intermediate",
+    "topic": "Forms",
+    "question": "What is the purpose of the `formenctype` attribute?",
+    "options": [
+      "- A) To specify how form data is encoded",
+      "- B) To override the form's enctype",
+      "- C) To set the MIME type for submission",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To specify how form data is encoded",
+    "w3schoolLink": "https://www.w3schools.com/html/html_forms.asp"
+  },
+  {
+    "id": "a201",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of Web Storage API in HTML5?",
+    "options": [
+      "- A) To store data on the server",
+      "- B) To store key-value pairs locally in the browser (localStorage and sessionStorage)",
+      "- C) To cache images",
+      "- D) To create databases on the server"
+    ],
+    "correctAnswer": "- A) To store data on the server",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a202",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "Explain the difference between data attributes and ARIA attributes in HTML.",
+    "options": [
+      "- A) They are the same thing",
+      "- B) Data attributes store custom data, ARIA attributes improve accessibility for assistive technologies",
+      "- C) ARIA attributes store custom data, data attributes are for accessibility",
+      "- D) Only one of them can be used in HTML5"
+    ],
+    "correctAnswer": "- A) They are the same thing",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a203",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What does the `contenteditable` attribute do?",
+    "options": [
+      "- A) It prevents editing of content",
+      "- B) It allows users to edit the content of an element directly in the browser",
+      "- C) It encrypts the content",
+      "- D) It creates a text editor"
+    ],
+    "correctAnswer": "- A) It prevents editing of content",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a204",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<picture>` element?",
+    "options": [
+      "- A) To display a single image",
+      "- B) To provide multiple image sources for responsive images based on device capabilities",
+      "- C) To create an image gallery",
+      "- D) To add captions to images"
+    ],
+    "correctAnswer": "- A) To display a single image",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a205",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "How does the `srcset` attribute work in responsive images?",
+    "options": [
+      "- A) It stores multiple image sources and lets the browser choose based on device resolution",
+      "- B) It creates a set of images",
+      "- C) It defines image source types",
+      "- D) It optimizes images for web use"
+    ],
+    "correctAnswer": "- A) It stores multiple image sources and lets the browser choose based on device resolution",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a206",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the difference between the `<article>` and `<section>` tags?",
+    "options": [
+      "- A) They are the same",
+      "- B) `<article>` is for independent content, `<section>` is for thematic grouping of content",
+      "- C) `<section>` is for independent content, `<article>` is for grouping",
+      "- D) `<article>` only works in older browsers"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a207",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "Explain the purpose of ARIA roles in HTML.",
+    "options": [
+      "- A) To style HTML elements",
+      "- B) To provide additional semantic meaning to elements for accessibility",
+      "- C) To create animations",
+      "- D) To validate HTML code"
+    ],
+    "correctAnswer": "- A) To style HTML elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a208",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the `<template>` tag used for?",
+    "options": [
+      "- A) To create HTML templates for display",
+      "- B) To hold HTML that is not to be rendered immediately, used with JavaScript",
+      "- C) To define a template for CSS styling",
+      "- D) To create reusable page layouts"
+    ],
+    "correctAnswer": "- A) To create HTML templates for display",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a209",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "How do you implement microdata in HTML5?",
+    "options": [
+      "- A) Using `<meta>` tags",
+      "- B) Using itemscope, itemtype, and itemprop attributes",
+      "- C) Using `<microdata>` tag",
+      "- D) Microdata is not part of HTML5"
+    ],
+    "correctAnswer": "- A) Using `<meta>` tags",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a210",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of the Intersection Observer API with HTML?",
+    "options": [
+      "- A) To observe changes in HTML elements",
+      "- B) To detect when elements become visible in the viewport",
+      "- C) To change HTML structure",
+      "- D) To monitor network requests"
+    ],
+    "correctAnswer": "- A) To observe changes in HTML elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a211",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "Explain the difference between `<figure>` and `<img>` tags.",
+    "options": [
+      "- A) They are the same",
+      "- B) `<figure>` is a container for images with optional captions, `<img>` just displays an image",
+      "- C) `<img>` is for responsive images, `<figure>` is not",
+      "- D) `<figure>` is deprecated"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a212",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What does the `loading=\"lazy\"` attribute do on an `<img>` tag?",
+    "options": [
+      "- A) It prevents the image from loading",
+      "- B) It defers loading until the image is near the viewport",
+      "- C) It makes the image load slowly",
+      "- D) It requires JavaScript to load the image"
+    ],
+    "correctAnswer": "- A) It prevents the image from loading",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a213",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "How do you create a custom element in HTML5?",
+    "options": [
+      "- A) Using the `<custom>` tag",
+      "- B) Using Web Components and the Custom Elements API with JavaScript",
+      "- C) Using special meta tags",
+      "- D) Custom elements are not possible"
+    ],
+    "correctAnswer": "- A) Using the `<custom>` tag",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a214",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of the `form` attribute on input elements?",
+    "options": [
+      "- A) To validate form input",
+      "- B) To associate an input with a form by its ID, even if it's outside the form element",
+      "- C) To create a form",
+      "- D) To style form inputs"
+    ],
+    "correctAnswer": "- A) To validate form input",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a215",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "Explain the difference between `required` and `aria-required` attributes.",
+    "options": [
+      "- A) They are the same",
+      "- B) `required` is for browser validation, `aria-required` is for assistive technologies",
+      "- C) `aria-required` is for browser validation, `required` is for CSS",
+      "- D) Only one should be used, never both"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a216",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What does the `novalidate` attribute do on a `<form>` tag?",
+    "options": [
+      "- A) It makes form validation stricter",
+      "- B) It disables the browser's default form validation",
+      "- C) It prevents form submission",
+      "- D) It validates only certain fields"
+    ],
+    "correctAnswer": "- A) It makes form validation stricter",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a217",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "How do you implement proper semantic markup for navigation?",
+    "options": [
+      "- A) Using multiple `<div>` elements",
+      "- B) Using `<nav>` with `<ul>`, `<li>`, and `<a>` tags",
+      "- C) Using only `<a>` tags",
+      "- D) Navigation markup doesn't matter"
+    ],
+    "correctAnswer": "- A) Using multiple `<div>` elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a218",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of the Shadow DOM in Web Components?",
+    "options": [
+      "- A) To hide HTML elements",
+      "- B) To encapsulate styles and markup within a component",
+      "- C) To create dark-themed websites",
+      "- D) To deprecate existing HTML"
+    ],
+    "correctAnswer": "- A) To hide HTML elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a219",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "Explain the difference between `rel=\"preload\"` and `rel=\"prefetch\"`.",
+    "options": [
+      "- A) They are the same",
+      "- B) Preload loads resources needed soon, prefetch loads resources that might be needed later",
+      "- C) Prefetch has higher priority than preload",
+      "- D) Only one works in modern browsers"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a220",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of the `<output>` element combined with form inputs?",
+    "options": [
+      "- A) To output errors",
+      "- B) To dynamically display calculated results from form inputs",
+      "- C) To show form validation messages",
+      "- D) To display submitted data"
+    ],
+    "correctAnswer": "- A) To output errors",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a221",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are ARIA landmarks and why are they important?",
+    "options": [
+      "- A) They mark important locations on a page",
+      "- B) They define structural regions for assistive technology navigation",
+      "- C) They create visual landmarks",
+      "- D) They highlight important content"
+    ],
+    "correctAnswer": "- A) They mark important locations on a page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a222",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are the common ARIA landmarks?",
+    "options": [
+      "- A) banner, main, navigation, contentinfo",
+      "- B) header, section, article, footer",
+      "- C) div, span, container, wrapper",
+      "- D) title, heading, paragraph, text"
+    ],
+    "correctAnswer": "- A) banner, main, navigation, contentinfo",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a223",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the `aria-label` attribute used for?",
+    "options": [
+      "- A) To create labels for form inputs",
+      "- B) To provide an accessible name for elements that don't have visible text labels",
+      "- C) To add labels to buttons",
+      "- D) To label sections"
+    ],
+    "correctAnswer": "- A) To create labels for form inputs",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a224",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the `aria-labelledby` attribute used for?",
+    "options": [
+      "- A) To create a label element",
+      "- B) To reference another element that labels the current element",
+      "- C) To connect labels to inputs",
+      "- D) To define label relationships"
+    ],
+    "correctAnswer": "- A) To create a label element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a225",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the `aria-describedby` attribute used for?",
+    "options": [
+      "- A) To describe an element",
+      "- B) To reference another element that provides a description",
+      "- C) To add tooltips",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To describe an element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a226",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-live` regions?",
+    "options": [
+      "- A) To keep content alive",
+      "- B) To announce dynamic content updates to screen readers",
+      "- C) To keep pages updated",
+      "- D) To refresh content"
+    ],
+    "correctAnswer": "- A) To keep content alive",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a227",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are the possible values for `aria-live`?",
+    "options": [
+      "- A) `on` and `off`",
+      "- B) `polite`, `assertive`, and `off`",
+      "- C) `active` and `inactive`",
+      "- D) `true` and `false`"
+    ],
+    "correctAnswer": "- A) `on` and `off`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a228",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-hidden`?",
+    "options": [
+      "- A) To hide elements visually",
+      "- B) To hide elements from assistive technology",
+      "- C) To hide decorative elements from screen readers",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To hide elements visually",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a229",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `aria-expanded` indicate?",
+    "options": [
+      "- A) That an element is expanded",
+      "- B) Whether an element is expanded or collapsed",
+      "- C) That content is expandable",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) That an element is expanded",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a230",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the `aria-current` attribute used for?",
+    "options": [
+      "- A) To mark the current item",
+      "- B) To mark the current page in navigation",
+      "- C) To indicate the currently active item in a navigation menu",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To mark the current item",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a231",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-controls`?",
+    "options": [
+      "- A) To control elements",
+      "- B) To indicate which elements are controlled by the current element",
+      "- C) To create control relationships",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To control elements",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a232",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-owns`?",
+    "options": [
+      "- A) To show ownership",
+      "- B) To indicate a parent-child relationship that isn't DOM-based",
+      "- C) To create relationships between elements",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To show ownership",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a233",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-pressed`?",
+    "options": [
+      "- A) To show pressed buttons",
+      "- B) To indicate the pressed state of a toggle button",
+      "- C) To show which buttons are active",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To show pressed buttons",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a234",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-checked`?",
+    "options": [
+      "- A) To show checked checkboxes",
+      "- B) To indicate the checked state of a checkbox or radio button",
+      "- C) To validate form inputs",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To show checked checkboxes",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a235",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-selected`?",
+    "options": [
+      "- A) To show selected items",
+      "- B) To indicate the selected state of an option or tab",
+      "- C) To highlight selected items",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To show selected items",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a236",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is microdata and why is it important?",
+    "options": [
+      "- A) It's small data in HTML",
+      "- B) It's structured data markup for search engines and other applications",
+      "- C) It improves page loading",
+      "- D) It's for storing custom data"
+    ],
+    "correctAnswer": "- A) It's small data in HTML",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a237",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are the main microdata attributes?",
+    "options": [
+      "- A) `itemscope`, `itemtype`, `itemprop`",
+      "- B) `data-item`, `data-type`, `data-prop`",
+      "- C) `item-scope`, `item-type`, `item-prop`",
+      "- D) `scope`, `type`, `prop`"
+    ],
+    "correctAnswer": "- A) `itemscope`, `itemtype`, `itemprop`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a238",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `itemscope` indicate?",
+    "options": [
+      "- A) It creates a scope for item properties",
+      "- B) It indicates the container of an item",
+      "- C) Both A and B",
+      "- D) It defines item visibility"
+    ],
+    "correctAnswer": "- A) It creates a scope for item properties",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a239",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `itemtype` specify?",
+    "options": [
+      "- A) The type of the item",
+      "- B) The schema or vocabulary used",
+      "- C) The structure of the item",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) The type of the item",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a240",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `itemprop` identify?",
+    "options": [
+      "- A) The property of an item",
+      "- B) The value of an item property",
+      "- C) The name of an item property",
+      "- D) Both A and C"
+    ],
+    "correctAnswer": "- A) The property of an item",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a241",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is JSON-LD and how does it relate to HTML?",
+    "options": [
+      "- A) It's a JavaScript framework",
+      "- B) It's a way to embed structured data in HTML using script tags",
+      "- C) It replaces microdata",
+      "- D) It's for CSS styling"
+    ],
+    "correctAnswer": "- A) It's a JavaScript framework",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a242",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is the difference between Schema.org and other microdata vocabularies?",
+    "options": [
+      "- A) They are the same",
+      "- B) Schema.org is the most widely adopted vocabulary for structured data",
+      "- C) Schema.org is for HTML5 only",
+      "- D) Other vocabularies are newer"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a243",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is RDFa and how does it compare to microdata?",
+    "options": [
+      "- A) They are the same",
+      "- B) RDFa is another way to embed semantic data in HTML, based on RDF",
+      "- C) RDFa is older than microdata",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a244",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is the purpose of Web Components?",
+    "options": [
+      "- A) To create reusable components",
+      "- B) To create encapsulated, reusable custom HTML elements",
+      "- C) To replace HTML elements",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To create reusable components",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a245",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What are the three main technologies in Web Components?",
+    "options": [
+      "- A) Custom Elements, Shadow DOM, HTML Templates",
+      "- B) Templates, Scripts, Styles",
+      "- C) Components, Elements, DOM",
+      "- D) HTML, CSS, JavaScript"
+    ],
+    "correctAnswer": "- A) Custom Elements, Shadow DOM, HTML Templates",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a246",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is a Custom Element?",
+    "options": [
+      "- A) A new HTML element",
+      "- B) An HTML element defined by developers",
+      "- C) A JavaScript class that extends HTMLElement",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) A new HTML element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a247",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is the naming requirement for custom elements?",
+    "options": [
+      "- A) They can be named anything",
+      "- B) They must contain a hyphen",
+      "- C) They must start with a capital letter",
+      "- D) They must be lowercase"
+    ],
+    "correctAnswer": "- A) They can be named anything",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a248",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is the Shadow DOM?",
+    "options": [
+      "- A) A hidden DOM tree attached to an element",
+      "- B) A way to encapsulate styles and structure",
+      "- C) Used in Web Components for encapsulation",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) A hidden DOM tree attached to an element",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a249",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is a slot in Web Components?",
+    "options": [
+      "- A) A placeholder for content",
+      "- B) A named location for content projection",
+      "- C) A way to insert external content into a component",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) A placeholder for content",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a250",
+    "level": "advanced",
+    "topic": "Lists",
+    "question": "What is the purpose of the `<slot>` element?",
+    "options": [
+      "- A) To create empty space",
+      "- B) To act as a placeholder for distributed content in Web Components",
+      "- C) To organize content",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create empty space",
+    "w3schoolLink": "https://www.w3schools.com/html/html_lists.asp"
+  },
+  {
+    "id": "a251",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is HTML Imports?",
+    "options": [
+      "- A) A way to import HTML files",
+      "- B) Previously used to load external HTML documents (now deprecated)",
+      "- C) A method to include HTML fragments",
+      "- D) Still widely used in modern browsers"
+    ],
+    "correctAnswer": "- A) A way to import HTML files",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a252",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the modern alternative to HTML Imports?",
+    "options": [
+      "- A) HTML Includes",
+      "- B) ES6 modules and fetch API",
+      "- C) iframes",
+      "- D) Web Components"
+    ],
+    "correctAnswer": "- A) HTML Includes",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a253",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of the `<script type=\"module\">` attribute?",
+    "options": [
+      "- A) To write modular JavaScript",
+      "- B) To use ES6 modules in HTML",
+      "- C) To load external modules",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To write modular JavaScript",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a254",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the difference between `<script>` and `<script type=\"module\">`?",
+    "options": [
+      "- A) They are the same",
+      "- B) Module scripts are deferred by default and use strict mode",
+      "- C) Module scripts are executed immediately",
+      "- D) Only one works in modern browsers"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a255",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of the `nomodule` attribute?",
+    "options": [
+      "- A) To prevent module loading",
+      "- B) To provide fallback scripts for browsers that don't support modules",
+      "- C) To disable modules",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To prevent module loading",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a256",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the Fetch API and how is it used with HTML?",
+    "options": [
+      "- A) To fetch images",
+      "- B) To make HTTP requests from JavaScript",
+      "- C) To load external resources",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To fetch images",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a257",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of `rel=\"dns-prefetch\"`?",
+    "options": [
+      "- A) To prefetch DNS records",
+      "- B) To improve performance by resolving DNS in advance",
+      "- C) To speed up external resource loading",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To prefetch DNS records",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a258",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of `rel=\"preconnect\"`?",
+    "options": [
+      "- A) To establish early connections",
+      "- B) To initiate early connection to an external domain",
+      "- C) To reduce connection latency",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To establish early connections",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a259",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of `rel=\"preload\"`?",
+    "options": [
+      "- A) To load resources early",
+      "- B) To tell the browser to start loading a resource with high priority",
+      "- C) To prioritize resource loading",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To load resources early",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a260",
+    "level": "advanced",
+    "topic": "Tables",
+    "question": "What is the purpose of `rel=\"prefetch\"`?",
+    "options": [
+      "- A) To fetch resources",
+      "- B) To download resources that might be needed for future navigation",
+      "- C) Low priority resource loading",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To fetch resources",
+    "w3schoolLink": "https://www.w3schools.com/html/html_tables.asp"
+  },
+  {
+    "id": "a261",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the `as` attribute used with in preload links?",
+    "options": [
+      "- A) To specify an alias",
+      "- B) To specify the type of resource being preloaded",
+      "- C) To identify the resource category",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To specify an alias",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a262",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `crossorigin` attribute?",
+    "options": [
+      "- A) To disable CORS",
+      "- B) To enable Cross-Origin Resource Sharing for external resources",
+      "- C) To allow cross-origin requests",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To disable CORS",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a263",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are the possible values for the `crossorigin` attribute?",
+    "options": [
+      "- A) `anonymous` and `use-credentials`",
+      "- B) `true` and `false`",
+      "- C) `cross` and `same`",
+      "- D) `allowed` and `denied`"
+    ],
+    "correctAnswer": "- A) `anonymous` and `use-credentials`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a264",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `integrity` attribute?",
+    "options": [
+      "- A) To ensure data integrity",
+      "- B) To verify that fetched resources haven't been tampered with",
+      "- C) To add a hash check for resources",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To ensure data integrity",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a265",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is Subresource Integrity (SRI)?",
+    "options": [
+      "- A) A security feature",
+      "- B) A mechanism to verify the integrity of external resources",
+      "- C) Used with the `integrity` attribute",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) A security feature",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a266",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `rel=\"manifest\"`?",
+    "options": [
+      "- A) To link to a manifest file",
+      "- B) To link to a web app manifest for PWA functionality",
+      "- C) To enable offline functionality",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To link to a manifest file",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a267",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is a Web App Manifest?",
+    "options": [
+      "- A) A JSON file describing a web application",
+      "- B) Used for Progressive Web Apps (PWAs)",
+      "- C) Defines app metadata, icons, and display preferences",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) A JSON file describing a web application",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a268",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of the `<meta name=\"viewport\">` tag?",
+    "options": [
+      "- A) To define the viewport for responsive design",
+      "- B) To control how a page is displayed on different devices",
+      "- C) To set zoom and scaling",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To define the viewport for responsive design",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a269",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `width=device-width` in viewport meta tag do?",
+    "options": [
+      "- A) Sets the viewport width to the device width",
+      "- B) Makes the page responsive",
+      "- C) Scales content to fit the device",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) Sets the viewport width to the device width",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a270",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `initial-scale=1.0` in viewport meta tag do?",
+    "options": [
+      "- A) Sets the initial zoom level",
+      "- B) Prevents zooming",
+      "- C) Defines the starting zoom level",
+      "- D) Disables user zoom"
+    ],
+    "correctAnswer": "- A) Sets the initial zoom level",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a271",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta name=\"description\">`?",
+    "options": [
+      "- A) To describe the page content",
+      "- B) Used by search engines for page summaries",
+      "- C) Affects SEO",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To describe the page content",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a272",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta name=\"keywords\">`?",
+    "options": [
+      "- A) To list keywords for the page",
+      "- B) Used by search engines (less important now)",
+      "- C) Affects SEO rankings",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To list keywords for the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a273",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta name=\"author\">`?",
+    "options": [
+      "- A) To specify the author of the page",
+      "- B) To provide copyright information",
+      "- C) Metadata about page creator",
+      "- D) Both A and C"
+    ],
+    "correctAnswer": "- A) To specify the author of the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a274",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta name=\"robots\">`?",
+    "options": [
+      "- A) To instruct search engine robots",
+      "- B) To control indexing and following links",
+      "- C) To prevent or allow crawling",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To instruct search engine robots",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a275",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are common values for `<meta name=\"robots\">`?",
+    "options": [
+      "- A) `index`, `noindex`, `follow`, `nofollow`",
+      "- B) `yes`, `no`",
+      "- C) `allow`, `deny`",
+      "- D) `on`, `off`"
+    ],
+    "correctAnswer": "- A) `index`, `noindex`, `follow`, `nofollow`",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a276",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta property=\"og:*\">`?",
+    "options": [
+      "- A) To add OpenGraph metadata",
+      "- B) For social media sharing previews",
+      "- C) To control how content appears on social platforms",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To add OpenGraph metadata",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a277",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is OpenGraph and why is it important?",
+    "options": [
+      "- A) A social media framework",
+      "- B) Metadata protocol for social media optimization",
+      "- C) Improves sharing appearance on platforms like Facebook",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) A social media framework",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a278",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta property=\"twitter:*\">`?",
+    "options": [
+      "- A) To add Twitter-specific metadata",
+      "- B) To optimize Twitter card sharing",
+      "- C) To control tweet appearance",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To add Twitter-specific metadata",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a279",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta http-equiv=\"refresh\">`?",
+    "options": [
+      "- A) To refresh the page",
+      "- B) To redirect after a delay",
+      "- C) To define refresh behavior",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To refresh the page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a280",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `<meta http-equiv=\"Content-Security-Policy\">`?",
+    "options": [
+      "- A) To define security policies",
+      "- B) To prevent certain types of attacks",
+      "- C) To restrict resource loading",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To define security policies",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a281",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is Content Security Policy (CSP)?",
+    "options": [
+      "- A) An HTTP header/meta tag",
+      "- B) A security mechanism to control resource loading",
+      "- C) Prevents XSS attacks",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) An HTTP header/meta tag",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a282",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of `<link rel=\"canonical\">`?",
+    "options": [
+      "- A) To specify the canonical URL",
+      "- B) To prevent duplicate content issues",
+      "- C) For SEO purposes",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To specify the canonical URL",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a283",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is a canonical URL and why does it matter?",
+    "options": [
+      "- A) The preferred URL for a page",
+      "- B) Helps search engines avoid duplicate content penalties",
+      "- C) Important for SEO",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) The preferred URL for a page",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a284",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of `<meta name=\"theme-color\">`?",
+    "options": [
+      "- A) To set browser theme color",
+      "- B) To define the color scheme for mobile browsers",
+      "- C) Affects address bar color on Android",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To set browser theme color",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a285",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of `<meta name=\"mobile-web-app-capable\">`?",
+    "options": [
+      "- A) To enable web app mode",
+      "- B) To allow full-screen display when added to home screen",
+      "- C) Apple Safari specific",
+      "- D) Both A and B"
+    ],
+    "correctAnswer": "- A) To enable web app mode",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a286",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the difference between `charset` and `content-type` meta tags?",
+    "options": [
+      "- A) They are the same",
+      "- B) `charset` is simpler, `content-type` is more comprehensive",
+      "- C) Only one should be used",
+      "- D) Both can be used together"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a287",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of semantic HTML in accessibility?",
+    "options": [
+      "- A) To improve readability",
+      "- B) To help screen readers understand page structure",
+      "- C) To improve SEO",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To improve readability",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a288",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the relationship between proper heading hierarchy and accessibility?",
+    "options": [
+      "- A) No relationship",
+      "- B) Helps screen reader users navigate",
+      "- C) Should go from h1 to h6 sequentially",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) No relationship",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a289",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What is the purpose of alt text in images?",
+    "options": [
+      "- A) To display when images fail to load",
+      "- B) To provide text for screen readers",
+      "- C) To improve SEO",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) To display when images fail to load",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a290",
+    "level": "advanced",
+    "topic": "Basic Tags",
+    "question": "What makes effective alt text?",
+    "options": [
+      "- A) It's always very long",
+      "- B) It describes the image concisely and accurately",
+      "- C) It should include \"image of\"",
+      "- D) It should be the same as the filename"
+    ],
+    "correctAnswer": "- A) It's always very long",
+    "w3schoolLink": "https://www.w3schools.com/html/html_basic.asp"
+  },
+  {
+    "id": "a291",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of `aria-label` vs descriptive text content?",
+    "options": [
+      "- A) They are the same",
+      "- B) `aria-label` is for screen readers, content is for everyone",
+      "- C) Use `aria-label` when no visible label exists",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) They are the same",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a292",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the importance of color contrast in accessibility?",
+    "options": [
+      "- A) No importance",
+      "- B) Helps users with visual impairments read content",
+      "- C) Should meet WCAG standards",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) No importance",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a293",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the WCAG standard?",
+    "options": [
+      "- A) Web Content Accessibility Guidelines",
+      "- B) Standards for web accessibility",
+      "- C) Defines conformance levels",
+      "- D) All of the above"
+    ],
+    "correctAnswer": "- A) Web Content Accessibility Guidelines",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a294",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are the WCAG conformance levels?",
+    "options": [
+      "- A) A, B, C",
+      "- B) Basic, Standard, Advanced",
+      "- C) A, AA, AAA",
+      "- D) 1, 2, 3"
+    ],
+    "correctAnswer": "- A) A, B, C",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a295",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the purpose of keyboard navigation support?",
+    "options": [
+      "- A) For convenience",
+      "- B) For users who can't use a mouse",
+      "- C) Essential accessibility feature",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) For convenience",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a296",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the `tabindex` attribute used for?",
+    "options": [
+      "- A) To create tabs",
+      "- B) To control the tab order of elements",
+      "- C) To make elements focusable",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) To create tabs",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a297",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What are the valid values for `tabindex`?",
+    "options": [
+      "- A) Any positive number",
+      "- B) -1, 0, or positive integers",
+      "- C) Only 0 and 1",
+      "- D) No restrictions"
+    ],
+    "correctAnswer": "- A) Any positive number",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a298",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `tabindex=\"0\"` do?",
+    "options": [
+      "- A) Removes focus ability",
+      "- B) Makes element focusable in natural tab order",
+      "- C) Disables tabbing",
+      "- D) Creates a tab"
+    ],
+    "correctAnswer": "- A) Removes focus ability",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a299",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What does `tabindex=\"-1\"` do?",
+    "options": [
+      "- A) Removes focus ability",
+      "- B) Makes element focusable programmatically but not via tab",
+      "- C) Disables the element",
+      "- D) Reverses tab order"
+    ],
+    "correctAnswer": "- A) Removes focus ability",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  },
+  {
+    "id": "a300",
+    "level": "advanced",
+    "topic": "Attributes",
+    "question": "What is the importance of proper semantic structure for accessibility?",
+    "options": [
+      "- A) No importance",
+      "- B) Helps all users navigate and understand content",
+      "- C) Essential for screen reader users",
+      "- D) Both B and C"
+    ],
+    "correctAnswer": "- A) No importance",
+    "w3schoolLink": "https://www.w3schools.com/html/html_attributes.asp"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "name": "html-exercise",
+  "version": "1.0.0",
+  "description": "Master HTML with hands-on practice through our interactive platform featuring progressive learning, real-world assessments, and comprehensive certifications.",
+  "main": "index.html",
+  "scripts": {
+    "prepare": "node scripts/parseMarkdown.js",
+    "dev": "vercel dev",
+    "dev:local": "node scripts/localServer.js",
+    "dev:watch": "nodemon scripts/localServer.js",
+    "build": "npm run prepare",
+    "deploy": "vercel --prod",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup": "bash scripts/setup-local.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/triaji-dev/html-exercise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/triaji-dev/html-exercise/issues"
+  },
+  "homepage": "https://github.com/triaji-dev/html-exercise#readme",
+  "dependencies": {
+    "@vercel/postgres": "^0.10.0",
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2",
+    "nodemon": "^3.1.7"
+  }
+}
