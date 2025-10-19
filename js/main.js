@@ -393,13 +393,19 @@ document.addEventListener('keypress', (e) => {
 });
 
 // Demo Mode - Quick access without signup
-async function enterDemoMode() {
+function enterDemoMode() {
     console.log('🚀 Starting demo mode...');
     
-    // Simple approach - just set demo data and redirect
     try {
+        // Clear any existing auth data
+        localStorage.removeItem('token');
+        localStorage.removeItem('userEmail');
+        localStorage.removeItem('isDemo');
+        localStorage.removeItem('demoProgress');
+        
         // Store demo session
-        localStorage.setItem('token', 'demo-token-' + Date.now());
+        const demoToken = 'demo-token-' + Date.now();
+        localStorage.setItem('token', demoToken);
         localStorage.setItem('userEmail', 'demo@htmlpractice.com');
         localStorage.setItem('isDemo', 'true');
         
@@ -412,13 +418,28 @@ async function enterDemoMode() {
         
         localStorage.setItem('demoProgress', JSON.stringify(demoProgress));
         
-        console.log('✅ Demo mode activated successfully');
+        console.log('✅ Demo mode setup completed');
+        console.log('Token:', demoToken);
+        console.log('isDemo:', localStorage.getItem('isDemo'));
         
-        // Show notification
-        alert('🚀 Demo Mode Activated!\n\nYou can now try all features without signup.\nStarting with Level 1...');
+        // Verify data is set
+        const verification = {
+            token: localStorage.getItem('token'),
+            email: localStorage.getItem('userEmail'),
+            isDemo: localStorage.getItem('isDemo'),
+            progress: localStorage.getItem('demoProgress')
+        };
         
-        // Redirect to quiz page for immediate demo
-        window.location.href = '/quiz?level=beginner';
+        console.log('🔍 Verification:', verification);
+        
+        // Show confirmation and redirect
+        alert('🚀 Demo Mode Activated!\n\nRedirecting to Level 1 Quiz...');
+        
+        // Small delay to ensure localStorage is written
+        setTimeout(() => {
+            console.log('🎯 Redirecting to quiz...');
+            window.location.href = '/quiz?level=beginner';
+        }, 100);
         
     } catch (error) {
         console.error('Demo mode error:', error);

@@ -145,19 +145,19 @@ app.post('/api/progress', async (req, res) => {
 
 // Serve static files and handle SPA routing
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
+  res.sendFile(path.join(__dirname, '..', 'index.html'));
 });
 
 app.get('/quiz', (req, res) => {
-  res.sendFile(path.join(__dirname, 'quiz.html'));
+  res.sendFile(path.join(__dirname, '..', 'quiz.html'));
 });
 
 app.get('/results', (req, res) => {
-  res.sendFile(path.join(__dirname, 'results.html'));
+  res.sendFile(path.join(__dirname, '..', 'results.html'));
 });
 
 app.get('/certification', (req, res) => {
-  res.sendFile(path.join(__dirname, 'certification.html'));
+  res.sendFile(path.join(__dirname, '..', 'certification.html'));
 });
 
 // Development info endpoint
